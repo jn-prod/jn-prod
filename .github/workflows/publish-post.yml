@@ -61,7 +61,7 @@ jobs:
       - name: Use ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0.9"
+          ruby-version: "4.0.10"
       - name: Publish
         env:
           BROUILLON: ${{ inputs.brouillon }}

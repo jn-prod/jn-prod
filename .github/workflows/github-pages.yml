@@ -36,7 +36,7 @@ jobs:
         id: ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0.9"
+          ruby-version: "4.0.10"
           bundler-cache: true
       # Pas de `version:` ici : la version fait foi dans package.json
       # ("packageManager": "pnpm@…"). La déclarer aux deux endroits fait échouer

@@ -1,0 +1,57 @@
+---
+layout: null
+permalink: /substack-import.xml
+sitemap: false
+# Flux à usage unique : import des guides dans Substack (Settings, Import), avant leurs 301.
+guides:
+  - /5-raisons-adherer-mbf-mountain-bikers-foundation.html
+  - /je-porte-un-casque-velo-vtt.html
+  - /plan-entrainement-vtt-rando-40km-2h.html
+  - /4-seances-home-trainer-progresser-vtt.html
+  - /ou-randonner-vtt-bretagne.html
+  - /20-elements-indispensables-pour-votre-sac-de-rando-raid-enduro-vtt.html
+  - /enduro-vtt-pilote-checklist-materiel.html
+  - /choisir-pedales-vtt-automatique-ou-plates.html
+  - /comment-choisir-la-taille-de-son-vtt-et-sa-position.html
+  - /choisir-son-pneu-vtt-hiver-boue.html
+  - /entrainement-vtt.html
+  - /comment-choisir-son-hometrainer-entrainement-vtt.html
+  - /comment-regler-les-suspensions-la-fourche-et-amortisseur-pour-vtt.html
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <language>fr</language>
+    <title>{{ site.title | xml_escape }} : guides</title>
+    <description>Guides de nicolasjouanno.com, pour import dans Substack.</description>
+    <link>{{ "/" | absolute_url }}</link>
+    <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+    {% capture absolute_src %}src="{{ site.url }}/{% endcapture %}
+    {% capture absolute_href %}href="{{ site.url }}/{% endcapture %}
+    {% for post in site.posts %}
+      {% unless page.guides contains post.url %}{% continue %}{% endunless %}
+      {% assign feed_content = post.content | replace: 'src="/', absolute_src | replace: 'href="/', absolute_href %}
+      <item>
+        <title>{{ post.title | xml_escape }}</title>
+        <description>{{ post.description | default: post.excerpt | strip_html | strip | xml_escape }}</description>
+        <content:encoded><![CDATA[
+          {% if post.image %}
+            <figure>
+              <img src="{{ post.image | absolute_url }}" alt="{{ post.image_alt | default: post.title | xml_escape }}"/>
+              {% if post.image_caption %}<figcaption>{{ post.image_caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
+            </figure>
+          {% endif %}
+          {{ feed_content }}
+        ]]></content:encoded>
+        <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <link>{{ post.url | prepend: site.url }}</link>
+        <guid isPermaLink="true">{{ post.url | prepend: site.url }}</guid>
+        <dc:creator>{{ site.author.name | xml_escape }}</dc:creator>
+      </item>
+    {% endfor %}
+  </channel>
+</rss>

@@ -2,21 +2,10 @@
 layout: null
 permalink: /substack-import.xml
 sitemap: false
-# Flux à usage unique : import des guides dans Substack (Settings, Import), avant leurs 301.
+# Flux à usage unique : import dans Substack (Settings, Import), avant les 301. Ne garder que les
+# posts pas encore importés, sinon Substack les double.
 guides:
-  - /5-raisons-adherer-mbf-mountain-bikers-foundation.html
-  - /je-porte-un-casque-velo-vtt.html
-  - /plan-entrainement-vtt-rando-40km-2h.html
-  - /4-seances-home-trainer-progresser-vtt.html
-  - /ou-randonner-vtt-bretagne.html
-  - /20-elements-indispensables-pour-votre-sac-de-rando-raid-enduro-vtt.html
-  - /enduro-vtt-pilote-checklist-materiel.html
-  - /choisir-pedales-vtt-automatique-ou-plates.html
-  - /comment-choisir-la-taille-de-son-vtt-et-sa-position.html
-  - /choisir-son-pneu-vtt-hiver-boue.html
-  - /entrainement-vtt.html
-  - /comment-choisir-son-hometrainer-entrainement-vtt.html
-  - /comment-regler-les-suspensions-la-fourche-et-amortisseur-pour-vtt.html
+  - /velo-boulot-dodo.html
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"

@@ -1,15 +1,13 @@
 ---
 title: "Le dossard n’est pas la destination"
 description: "Onze rendez-vous en novembre, et presque partout le même choix : la distance se décide le matin, à la table d’inscription."
-category: newsletter
 permalink: /la-sortie/2026-11/
 image: /images/posts/la-rioja-pente-moussue.jpg
 image_alt: "Pente d’herbe et de mousse parsemée de pierres plates grises, entre deux rideaux de feuillus, qui monte vers une trouée de ciel. Une branche morte traverse le premier plan."
 image_caption: "La Rioja (Espagne), le 13 août 2026. Une randonnée dans les massifs, au lendemain de l’éclipse solaire. Fujifilm X70 © Nicolas Jouanno."
+pin: true
 tags:
   - outdoor
-  - la-sortie
-pin: true
 ---
 
 Bonjour,
@@ -86,7 +84,7 @@ Ton club prépare une randonnée ? [Ajoute-la au calendrier](/events/ajouter.htm
 
 Si cette édition t'aide à préparer ta prochaine sortie, transfère-la à ton club ou à la personne avec qui tu aimerais partir. C’est le geste le plus simple pour soutenir le projet et faire circuler des informations utiles en Bretagne.
 
-**Tu as reçu cette lettre par transfert ?** [Reçois la prochaine édition](https://www.nicolasjouanno.com/la-sortie/subscribe/).
+**Tu as reçu cette lettre par transfert ?** [Reçois la prochaine édition](https://bynicolasjd.substack.com/subscribe).
 
 À bientôt,
 

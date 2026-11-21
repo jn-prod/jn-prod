@@ -5,20 +5,8 @@ date: 2019-06-18 09:00:00.000000000 +02:00
 type: post
 
 author: nicolas
-image: assets/public/images/posts/taig-khris.jpg
-
-categories:
-- Tech
-- Experience
-
-tags:
-- Koudetat
-- Taig Khris
-- Autodidacte
-- Seo
-- Brian Dean
-- Blog
-- backlinko
+image: /images/posts/taig-khris.jpg
+image_alt: "Homme souriant tenant deux smartphones qui affichent une application"
 
 podcast:
   title: "Koudetat x Taïg Khris (Part.1)"
@@ -67,7 +55,8 @@ newsfeed:
     - "Contre culture"
     - "Société"
     description: "On a conscience que notre génération à la lourde tâche de trouver des solutions face aux enjeux climatiques actuels. Le modèle de société que nous avons pendant longtemps idéalisé et encore dominant aujourd’hui, n’est pas viable à long terme. Voici le quotidien des habitants de CrunchyTown qui répondent à leur façon à cet enjeu."    
-
+tags:
+  - work
 ---
 Cette semaine dédiée aux bacheliers me rappelle la seule phrase apprise à la lettre de mes années lycée, je la dois à un super prof de philo : "N'ayez pas peur d'apprendre, de vous informer et de découvrir de nouvelles choses tout au long de votre vie." Avec le recul, je me dis que s'était sa façon de nous dire que ce qui compte c'est le voyage.
 

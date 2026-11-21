@@ -4,16 +4,11 @@ title: "#21 - Quels sont les 8 points communs entre un cycliste et les super-hé
 date: 2018-09-30 07:00:00.000000000 +01:00
 type: post
 
-categories:
-- Sport
-
-tags:
-- Cyclisme
-- Clichée
-- Super héro
-
 author: nicolas
-image: assets/public/images/posts/batmanbike-820-810x506.jpg
+image: /images/posts/batmanbike-820-810x506.jpg
+image_alt: "Illustration de Batman et Robin sur un tandem"
+tags:
+  - outdoor
 ---
 <em>Il en faut du courage pour faire du vélo. Pourtant vous êtes des milliers à en faire tous les jours. A qui ressemble le plus le cycliste en 2018?
 </em>

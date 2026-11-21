@@ -5,29 +5,10 @@ date: 2019-03-29 09:00:00.000000000 +02:00
 type: post
 
 author: nicolas
-image: assets/public/images/posts/yoann-stuck.jpeg
-
-
-categories:
-- Sport
-
+image: /images/posts/yoann-stuck.jpeg
+image_alt: "Coureur à l'arrivée d'une course, fumigènes rouges en main, dans une rue pavée"
 tags:
-- Yoann Stuck
-- BELLE ILE EN TRAIL
-- Ryno Griesel
-- Ryan Sandes
-- Great Himalaya Trail
-- ultra talk
-- dans la tête d'un coureur
-- Tarawera Ultramarathon
-- Outise magazine
-- Tour du Mont Blanc
-- Alastair Humphreys
-- PPG
-- Proprioception
-- Gammes course à pieds
-- Vélobox
-
+  - outdoor
 ---
 *Aujourd'hui, découvrez la punchline de Yoann Stuck, une semaine d'avant course avec Ryan Sandes, les 25 meilleures destinations pour randonner, s'entrainer sans courir, la vélobox.*
 

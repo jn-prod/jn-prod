@@ -1,12 +1,8 @@
 ---
-category: recit
 title: J'ai tué mon SaaS. Je l'ai reconstruit comme agent IA.
 description: "Le SaaSpocalypse vu d'un dev frontend : ce qui meurt, ce qui survit, et l'app IA-native — LLM interface, agent moteur, mémoire au lieu de base. Le cas concret de feezify, reconstruit en agent, zéro infra."
 tags:
   - work
-  - web
-  - ia
-
 ---
 
 On commence à appeler ça le SaaSpocalypse.
@@ -71,6 +67,6 @@ Et — c'est le point qui compte — **la méthode est ouverte.** Le dépôt est
 
 Parce que c'est, je crois, le mouvement de fond : on arrête de construire des apps, on construit des **agents qui s'installent sur l'IA des gens.** Et que la meilleure façon de comprendre une techno, c'est de la montrer par le vécu — ici, un vieux projet à moi, ressuscité autrement.
 
-Si tu lis tes propres données d'entraînement, la page de feezify est **[ici](/feezify.html)**. Les nouvelles de la beta passent par la newsletter de Nicolas.
+Si tu lis tes propres données d'entraînement, la page de feezify est **[ici](https://feezify.nicolasjouanno.com/)**. Les nouvelles de la beta passent par la newsletter de Nicolas.
 
 Et si tu construis des choses avec des agents, le dépôt est ouvert : **[github.com/jn-prod/feezify](https://github.com/jn-prod/feezify)**. La méthode est dedans, en clair.

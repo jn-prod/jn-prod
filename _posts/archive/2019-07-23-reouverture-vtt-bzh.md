@@ -5,18 +5,8 @@ date: 2019-07-23 09:00:00.000000000 +02:00
 type: post
 
 author: nicolas
-image: assets/public/images/posts/vttbzh.png
-
-categories:
-- Sport
-- Experience
-
-tags:
-- Nouvelle Ecole
-- Jean de La Rochebrochard
-- Side Project
-- GTD
-- Inbox 0
+image: /images/posts/vttbzh.png
+image_alt: "Formulaire de recherche du site VTT.bzh devant un paysage de chemin avec des vététistes"
 
 podcast:
   title: "#15 - JEAN DE LA ROCHEBROCHARD - ORGANISÉ COMME UNE MACHINE POUR VIVRE COMME UN HUMAIN"
@@ -41,7 +31,8 @@ course:
   - "PersonnalGrowth "
   - "Academy"
   description: "Dans cette vidéo, tu vas découvrir la méthode GTD inventée par David Allen et qui est pour moi la clé du succès pour tous ceux et celles qui ont la \"tête qui fume...\".Tu sais: lorsque tu as l'impression d'être dépassé, de ne plus gérer son stress et si peu de temps pour tant de choses à faire 😱"
-
+tags:
+  - work
 ---
 Aujourd’hui, ceux qui ne me suivent pas sur facebook vont redécouvrir un projet né en 2013: vtt.bzh, que je mettais hors-ligne il y a un an.
 

@@ -4,16 +4,11 @@ title: "#24 - Je change mes habitudes sportives pendant l'inter-saison. Et vous 
 date: 2018-10-19 09:00:00.000000000 +02:00
 type: post
 
-categories:
-- Sport
-- Inspiration
-- Coach
-
-tags:
-- Sport
-
 author: nicolas
-image: assets/public/images/posts/habitude-intersaison.jpg
+image: /images/posts/habitude-intersaison.jpg
+image_alt: "Vélo accroché au mur d'une entrée, à côté d'un portemanteau"
+tags:
+  - outdoor
 ---
 <em>Si je suis aujourd'hui un "touche à tout" sportif, c'est surement parce que mes entraineurs ont entretenu cette facette de ma personnalité tout le long de ma carrière. En saison, je faisais jusqu'à trente heures de vélo par semaine, avec 2-3 coupures allant de trois jours à une semaine. Alors, quand venais la fin de la saison, généralement, c'était le ras le bol, j'avais vraiment hâte de profiter de cette coupure. Mon seul tracas, combien de temps ? Couper trop longtemps était synonyme de perdre mes acquis, pas assez et je ne récupérerais pas assez physiquement et psychologiquement.</em>
 

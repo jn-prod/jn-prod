@@ -1,13 +1,10 @@
 ---
-category: recit
 title: Comment progresser sans compétition ?
 description: "Comment rester motivé et progresser sans compétition ? Sources de motivation, gestion des saisons et entraînement intelligent pour les sportifs autodidactes."
+image: /images/posts/1029035155.jpg
+image_alt: "Mer sous un ciel nuageux, reflets de lumière à l'horizon"
 tags:
   - outdoor
-  - vtt
-  - entraînement
-  - compétition
-image: /images/posts/1029035155.jpg
 ---
 
 _Ce n'est pas toujours simple de trouver la motivation. Dans cet article, je vais partager avec toi ce qui me motive le plus pour me bouger, mais aussi ce qui me peut transformer une sortie de running en sortie de vélo, une balade en bord en mer en session de surf..._

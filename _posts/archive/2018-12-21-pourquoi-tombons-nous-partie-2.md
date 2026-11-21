@@ -4,16 +4,11 @@ title: "#32 - Pourquoi tombons-nous ? - partie 2"
 date: 2018-12-21 09:00:00.000000000 +02:00
 type: post
 
-categories:
-- Sport
-
-tags:
-- Sport
-- Blessure
-- Studio
-
 author: nicolas
-image: assets/public/images/posts/batman-blesse.jpg
+image: /images/posts/batman-blesse.jpg
+image_alt: "Deux hommes dans le salon d'un manoir, l'un en robe de chambre, l'autre en costume"
+tags:
+  - outdoor
 ---
 <em>Si tu fais partie de ceux qui sont restés sur leur fin à la lecture de la <a href="/pourquoi-tombons-nous.html">première partie de cette story</a> bonne lecture. bonne lecture. Sinon bon rattrapage et bonne lecture !</em>
 

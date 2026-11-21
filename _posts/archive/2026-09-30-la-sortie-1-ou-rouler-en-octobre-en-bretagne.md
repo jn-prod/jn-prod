@@ -4,11 +4,9 @@ description: 31 randonnées annoncées, des rendez-vous solidaires pour Octobre 
 image: /images/posts/broceliande-siege-de-merlin.jpg
 image_alt: Vue depuis une dalle rocheuse sur une vallée couverte de forêt, sous un ciel bleu sans nuage.
 image_caption: "[Paimpont](https://maps.app.goo.gl/zQG3AtCYShfiXrZr5?g_st=ic), le 5 juillet 2026. Une journée à marcher dans la forêt de Brocéliande, sur les traces du siège de Merlin. Fujifilm X70 © Nicolas Jouanno."
-category: newsletter
 permalink: /la-sortie/2026-10/
 tags:
   - outdoor
-  - la-sortie
 ---
 Salut,
 
@@ -119,7 +117,7 @@ Ton club prépare une randonnée ? [Ajoute-la au calendrier](/events/ajouter.htm
 
 Si cette édition t'aide à préparer ta prochaine sortie, transfère-la à ton club ou à la personne avec qui tu aimerais partir. C’est le geste le plus simple pour soutenir le projet et faire circuler des informations utiles en Bretagne.
 
-**Tu as reçu cette lettre par transfert ?** [Reçois la prochaine édition](https://www.nicolasjouanno.com/la-sortie/subscribe/).
+**Tu as reçu cette lettre par transfert ?** [Reçois la prochaine édition](https://bynicolasjd.substack.com/subscribe).
 
 À bientôt,
 

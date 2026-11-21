@@ -5,29 +5,10 @@ date: 2019-03-22 09:00:00.000000000 +02:00
 type: post
 
 author: nicolas
-image: assets/public/images/posts/steven-le-hyaric.jpg
-
-
-categories:
-- Sport
-- Experience
-- Tech
-
+image: /images/posts/steven-le-hyaric.jpg
+image_alt: "Cycliste casqué, lunettes de soleil, devant la tour Eiffel"
 tags:
-- Steven Le Hyaric
-- Ultra talk
-- Arnaud Manzanini
-- Vaude
-- Pedaled
-- Invision
-- Notion
-- Pocket
-- Evernote
-- Asana
-- Jochen Mesle
-- Max Kroneck
-- Billy Yang
-- Anton Krupicka
+  - outdoor
 ---
 *Aujourd'hui, découvrez le défi fou de Steven Le Hyaric, une traversée des montagnes sans moteur pour Jochen Mesle et Max Kroneck, le rapport à la compétition d'Anton Krupicka...*
 

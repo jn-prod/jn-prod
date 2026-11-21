@@ -1,12 +1,8 @@
 ---
-category: recit
 title: "Galette sans gluten : ce que rembourse réellement l’Assurance Maladie"
 description: "La galette des rois sans gluten est-elle remboursée ? Les faits sur la prise en charge liée à la maladie cœliaque, loin du bad buzz."
 tags:
-  - sans-gluten
   - nutrition
-  - santé
-
 ---
 
 Hier, j’ai signalé, via les outils dédiés des plateformes, plusieurs prises de parole que j’estime relever de la désinformation :
@@ -78,7 +74,7 @@ Il y a quelques semaine, j’ai créer un petit [quizz qui permet de tester ses 
 
 ## Pour aller plus loin
 
-- [Vivre sans gluten au quotidien](/nutrition/sans-gluten.html) — mes repères concrets, par expérience
+- Vivre sans gluten au quotidien — mes repères concrets, par expérience
 - [Gluten ou pas gluten ?](/apps/gluten-not-gluten/) — le quiz pour s'entraîner à repérer le gluten
 
 ## Sources

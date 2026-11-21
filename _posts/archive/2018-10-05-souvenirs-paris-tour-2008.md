@@ -4,16 +4,11 @@ title: "#22 - Et si on parlais de souvenirs de courses sur Paris-Tours ?"
 date: 2018-10-05 09:00:00.000000000 +02:00
 type: post
 
-categories:
-- Sport
-
-tags:
-- Cyclisme
-- Compétition
-- Souvenirs
-
 author: nicolas
-image: assets/public/images/posts/17100507121120413515302883.jpg
+image: /images/posts/17100507121120413515302883.jpg
+image_alt: "Peloton de coureurs sur une route de campagne plate"
+tags:
+  - outdoor
 ---
 <em>aujourd'hui, je vais vous parler de quelques souvenirs que m'évoquent le mois d'octobre. Plus que de belles couleurs , des coucher de soleil et des châtaignes qui ornent les routes, voici quelques souvenirs au coeur du peloton.
 </em>

@@ -4,19 +4,13 @@ title: "#25 - Voici mes meilleures sources de motivation pour faire du sport."
 date: 2018-10-26 09:00:00.000000000 +02:00
 type: post
 
-categories:
-- Sport
-
-tags:
-- Sport
-- Motivation
-- Top
-- Meilleurs
-
 author: nicolas
-image: assets/public/images/posts/sources-motivation.jpg
+image: /images/posts/sources-motivation.jpg
+image_alt: "Silhouettes d'arbres sous un ciel de coucher de soleil rose"
+tags:
+  - outdoor
 ---
-<em>Ce n'est pas toujours simple de trouver la motivation. Dans cet article, je vais partager avec vous ce qui me motive le plus pour me bouger, mais aussi ce qui me peut transformer une sortie de running en sortie de vélo, une balade en bord en mer en session de surf... Tu en veux plus que cinq ? Suis-moi sur <a href="{{ site.data.authors.nicolas.facebook }}" rel="nofollow" target="_blank">facebook</a> ou <a href="https://instagram.com/{{ site.data.authors.nicolas.instagram }}" rel="nofollow" target="_blank">instagram</a>, je vais partager plus régulièrement ces moments !</em>
+<em>Ce n'est pas toujours simple de trouver la motivation. Dans cet article, je vais partager avec vous ce qui me motive le plus pour me bouger, mais aussi ce qui me peut transformer une sortie de running en sortie de vélo, une balade en bord en mer en session de surf... Tu en veux plus que cinq ? Suis-moi sur facebook ou <a href="https://instagram.com/{{ site.data.authors.nicolas.instagram }}" rel="nofollow" target="_blank">instagram</a>, je vais partager plus régulièrement ces moments !</em>
 
 ## En vrac :
 
@@ -33,7 +27,7 @@ On garde tous notre âme d'enfant.
 
 Regardez comment le monde n'existe plus pour un enfant quand il découvre une nouvelle chose. Encore plus, lorsqu' il s'approprie un nouveau jouet ! Je pense que le sport préserve notre âme d'enfant. On est tous à la recherche du plaisir lorsque l'on fait du sport. Nos équipements y contribuent pleinement, comme des jouets. Ils nous replongent en enfance quand nous les découvrons, les sortons et les entretenons. Ils améliorent nos sensations quand nous les choisissons pour leur technique. Ils nous donnent un style quand on les choisit avec goût. Ils rendent jaloux nous amis quand il s'agit d'une nouveauté.
 
-Bref ! Besoin d'idées pour votre prochain équipement, <a href="/shop.html">regardez le mien</a>.
+Bref ! Besoin d'idées pour votre prochain équipement, regardez le mien.
 
 ## La météo {#meteo}
 

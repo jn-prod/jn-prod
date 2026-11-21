@@ -7,13 +7,12 @@ layout: post
 title: "MVP, sujet de Growth hacking ou Product management ? A coder."
 date: 2017-09-05 17:17:22.000000000 +02:00
 type: post
-image: assets/public/images/posts/ee0f0-1runhnmhrsyxmx90d-rppoa.jpeg
-
-categories:
-- Experience
-- Tech
+image: /images/posts/ee0f0-1runhnmhrsyxmx90d-rppoa.jpeg
+image_alt: "Développeur au clavier devant un écran affichant du code, sur un bureau en bois"
 
 author: nicolas
+tags:
+  - work
 ---
 ##
 

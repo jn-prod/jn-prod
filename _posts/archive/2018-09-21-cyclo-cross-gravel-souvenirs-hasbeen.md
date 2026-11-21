@@ -4,18 +4,12 @@ title: "#20 - Le cyclo-cross quand il était has-been !"
 date: 2018-09-21 07:00:00.000000000 +01:00
 type: post
 
-categories:
-- Sport
-
-tags:
-- Souvenirs
-- Gravel
-- Cyclo-cross
-- CX
-
 author: nicolas
-image: assets/public/images/posts/unspecified-4.jpg
+image: /images/posts/unspecified-4.jpg
+image_alt: "Deux coureurs de cyclo-cross dans une côte en herbe, en noir et blanc"
 featured: true
+tags:
+  - outdoor
 ---
 <em>aujourd'hui je vais vous parler de souvenirs de jeunesse ! Cette semaine, je suis tombé sur <a href="https://www.rapha.cc/fr/fr/stories/get-across-it" rel="nofollow" target="_blank">cet article</a> qui m'a rappelé quelques souvenirs. Par nostalgie, je me suis prêté au jeu de reprendre quelques une des questions posées aux athlètes et d'y répondre.</em>
 

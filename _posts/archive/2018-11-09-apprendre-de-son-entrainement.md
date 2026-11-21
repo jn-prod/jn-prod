@@ -4,18 +4,11 @@ title: "#26 - Commencez à apprendre de votre entrainement."
 date: 2018-11-09 09:00:00.000000000 +02:00
 type: post
 
-categories:
-- Sport
-- Experience
-
-tags:
-- Sport
-- Entrainement
-- Conseils
-- Suivi
-
 author: nicolas
-image: assets/public/images/posts/apprendre-de-son-entrainement.png
+image: /images/posts/apprendre-de-son-entrainement.png
+image_alt: "Illustration « Apprendre de son entraînement » : tracé cardiaque entre une montre et un téléphone"
+tags:
+  - outdoor
 ---
 <em>Vous avez dû noter mon silence de la semaine passée. Peut-être que vous pensez que c'est à cause du pont de la Toussain. Oui j'ai fait le pont ... Mais la raison est un peu plus originale. Vous ne le savez surement pas, j'écris mes articles au fil des semaines. Alors, si je vous dis que j'ai utilisé mon temps de créativité à ajouter une nouvelle fonctionnalité à l'application <a href="https://app.nicolasjouanno.com" rel="nofollow" target="_blank">feezify:me</a> vous comprendrez que je ne peux pas courir plusieurs lièvres.</em>
 

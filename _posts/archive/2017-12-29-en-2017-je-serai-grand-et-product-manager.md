@@ -3,19 +3,12 @@ layout: post
 title: "#15 - En 2017, je serai grand … et Product Manager !"
 date: 2017-12-29 11:18:27.000000000 +01:00
 type: post
-image: assets/public/images/posts/39a5c-1ni7nnqxyi0uxzk_zhrvqnq.png
-
-categories:
-- Experience
-- Tech
-
-tags:
-- Jobs
-- Learning
-- Personal Development
-- Product Management
+image: /images/posts/39a5c-1ni7nnqxyi0uxzk_zhrvqnq.png
+image_alt: "Illustration d'un homme de dos devant des écrans de graphiques"
 
 author: nicolas
+tags:
+  - work
 ---
 <em>Dix ans après mon dernier diplôme, je continue de me former et d’apprendre <strong>tous les</strong> jours. Qu’<strong>il s’agisse</strong> de se perfectionner, mettre à jour une compétence ou en acquérir de nouvelles : le Marketing, le Design et la <strong><em>Tech</em></strong> sont <strong>des domaines qui me passionnent</strong> au point que leur apprentissage est naturel. Je me <em>qualifierais</em> plus <strong>d’</strong>autodidacte que d’un résultat des bancs de l’école.</em>
 

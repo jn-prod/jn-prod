@@ -3,18 +3,12 @@ layout: post
 title: "#17 - Hacker la formation en ligne du Wagon c’est possible"
 date: 2018-05-17 10:34:31.000000000 +02:00
 type: post
-image: assets/public/images/posts/c5003-1kssthhideej19hixqnerug.png
-
-categories:
-- Experience
-- Tech
-
-tags:
-- Web Development
-- Learning
-- Programming
+image: /images/posts/c5003-1kssthhideej19hixqnerug.png
+image_alt: "Capture d'écran de la page d'accueil d'une formation en ligne, bandeau bleu"
 
 author: nicolas
+tags:
+  - work
 ---
 <em>Voulant toujours aller plus loin dans mes growth-hack la programmation devenait incontournable. Attiré par la track en ligne growth-hack de Le Wagon, je n’ai jamais terminé l’achat de ma formation, pourtant c’est comme si je l’avais suivi.</em>
 

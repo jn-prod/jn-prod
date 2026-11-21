@@ -3,19 +3,12 @@ layout: post
 title: "#14 - Pourquoi j’ai codé mon premier site web dynamique en NodeJS, de A à Z."
 date: 2017-10-30 06:01:00.000000000 +01:00
 type: post
-image: assets/public/images/posts/d5fc1-15p2d6fclh0dt9hc4wri4hw.jpeg
-
-categories:
-- Experience
-- Tech
-
-tags:
-- Web Development
-- Learning
-- Programming
-- Startup
+image: /images/posts/d5fc1-15p2d6fclh0dt9hc4wri4hw.jpeg
+image_alt: "Tasse de café devant un ordinateur portable affichant du code"
 
 author: nicolas
+tags:
+  - work
 ---
 <em>Si je m’amuse du développement front-end d’un site internet, mixant : HTML, CSS et JavaScript, me lancer dans le développement back-end fait naître chez moi d’avantage de questions, de l’apprentissage de langages à la gestion de bases données en passant par l’utilisation de framework.</em>
 <hr />

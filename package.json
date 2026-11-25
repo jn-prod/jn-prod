@@ -45,7 +45,7 @@
     "modern-normalize": "^3.0.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "1.65.1",
     "eslint": "^10.13.0",

@@ -22,10 +22,10 @@ Ce site garde la forme d’un profil, celle que tout le monde sait lire. Dessous
 
 Leur nom reprend les « [slash pages](https://slashpages.net/) », ces pages placées à la racine d’un site (`/about`, `/now`, `/blogroll`…).
 
-- [À propos](/about/) : qui je suis, d’où je viens.
-- [En ce moment](/now/) : ce qui m’occupe, daté et mis à jour quand ça change.
-- [Abonnements](/blogroll/) : les blogs que je suis. Cette page n’est pas indexée par les moteurs de recherche.
-- [Flux RSS](/feed.xml) et [flux JSON](/feed.json) : les publications du site et de La Sortie, pour un lecteur de flux.
+- [À propos](about.md) : qui je suis, d’où je viens.
+- [En ce moment](now.md) : ce qui m’occupe, daté et mis à jour quand ça change.
+- [Abonnements](blogroll.md) : les blogs que je suis.
+- Les textes publiés continuent sur [La sortie](https://bynicolasjd.substack.com/).
 
 ## Ce que je n’ai pas mis en place
 

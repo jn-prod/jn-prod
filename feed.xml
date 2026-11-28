@@ -1,4 +1,0 @@
----
-layout: null
----
-{% include rss-feed.xml title=site.title description=site.description link="/" self_url="/feed.xml" update_period="daily" %}

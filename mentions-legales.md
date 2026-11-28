@@ -17,7 +17,7 @@ Pour toute question concernant le site ou tes données personnelles : [contact@n
 
 ## Hébergement
 
-Le site est hébergé sur GitHub Pages par GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis.
+Le site n’est plus publié. Les textes sont conservés dans ce dépôt GitHub (GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis).
 
 ## Propriété intellectuelle
 

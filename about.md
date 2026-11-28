@@ -10,15 +10,15 @@ permalink: /about/
   <p>Je raconte ce que nous trouvons en chemin et je construis des agents IA, que j’éprouve sur mes propres projets.</p>
 </hgroup>
 
-<p class="u-text--center h-card"><data class="p-name" value="Nicolas Jouanno"></data><data class="u-url u-uid" value="https://www.nicolasjouanno.com/"></data><img class="c-avatar c-avatar--xlarge u-photo" src="/images/nicolas-jouanno.jpg" alt="Portrait de Nicolas Jouanno" width="256" height="256" /></p>
+<p class="u-text--center h-card"><data class="p-name" value="Nicolas Jouanno"></data><data class="u-url u-uid" value="https://www.nicolasjouanno.com/"></data><img class="c-avatar c-avatar--xlarge u-photo" src="images/nicolas-jouanno.jpg" alt="Portrait de Nicolas Jouanno" width="256" height="256" /></p>
 
-Le vélo a d'abord donné le rythme. J'ai été [cycliste professionnel]({{ site.author.wikipedia }}) chez Bretagne Schuller. J'ai pris part à cinq championnats de France, avant qu'une blessure ne m'oblige à raccrocher. Mon [palmarès cycliste](#palmares) retrace ces saisons.
+Le vélo a d'abord donné le rythme. J'ai été [cycliste professionnel](https://fr.wikipedia.org/wiki/Nicolas_Jouanno) chez Bretagne Schuller. J'ai pris part à cinq championnats de France, avant qu'une blessure ne m'oblige à raccrocher. Mon [palmarès cycliste](#palmares) retrace ces saisons.
 
 Aujourd'hui, je roule et je cours autrement. Avec ma famille, nous parcourons l'Europe en van au rythme des vacances, avec les vélos, les chaussures de trail et la contrainte du sans gluten dans nos bagages.
 
 Je crée sur le web depuis plus de vingt ans : d’abord sur Skyblog et MySpace en 2005, puis sur ce site, en ligne depuis 2008. J’y publie lorsqu’une expérience mérite d’être partagée ou qu’un problème vécu appelle une réponse concrète.
 
-<p><a href="/posts.html" class="c-button c-button--dark-outline">Voir toutes les publications</a></p>
+<p><a href="README.md#articles" class="c-button c-button--dark-outline">Voir toutes les publications</a></p>
 
 ## Du vélo au web {#parcours}
 
@@ -28,27 +28,16 @@ Aujourd’hui, je suis Lead développeur frontend dans la core team de [MGDIS](h
 
 ### Repères
 
-- Depuis <time datetime="2019">2019</time>, je travaille chez [MGDIS](https://github.com/MGDIS) sur le design system : Web Components, SCSS, accessibilité RGAA et accompagnement des équipes. En <time datetime="2025">2025</time>, j’ai présenté à [Paris-Web](/paris-web-2025.html), avec Simon, notre retour d’expérience sur un design system accessible by design.
+- Depuis <time datetime="2019">2019</time>, je travaille chez [MGDIS](https://github.com/MGDIS) sur le design system : Web Components, SCSS, accessibilité RGAA et accompagnement des équipes. En <time datetime="2025">2025</time>, j’ai présenté à [Paris-Web](posts/2025-09-26-paris-web-2025.md), avec Simon, notre retour d’expérience sur un design system accessible by design.
 - De <time datetime="2016">2016</time> à <time datetime="2019">2019</time>, chez REF SPORT, j’ai mené des applications web, du besoin et du prototypage jusqu’au design d’interface, à la mise en production et aux supports de communication.
 - Entre <time datetime="2011">2011</time> et <time datetime="2016">2016</time>, Twinner Sport puis cyclesportnature.fr m’ont fait passer du web éditorial et e-commerce à la responsabilité d’une activité : communication, site, SEO, newsletters, équipe et budget.
-- Depuis <time datetime="2008">2008</time>, je tiens nicolasjouanno.com. En <time datetime="2013">2013</time>, j’ai lancé vtt.bzh pour répondre à une question de pratiquant : où rouler dimanche ? Ce calendrier vit aujourd’hui sur la page [Événements]({% link events/index.html %}).
+- Depuis <time datetime="2008">2008</time>, je tiens nicolasjouanno.com. En <time datetime="2013">2013</time>, j’ai lancé vtt.bzh pour répondre à une question de pratiquant : où rouler dimanche ? Ce calendrier vit aujourd’hui sur la page [Événements](README.md#événements).
 - En <time datetime="2026">2026</time>, j’ai repris [feezify](https://feezify.nicolasjouanno.com/fr/), un carnet d’entraînement initié en <time datetime="2018">2018</time>, pour comprendre les systèmes agentiques de l’intérieur. Il reste en ligne, en maintenance, avec ce qu’il m’a appris.
 - Depuis <time datetime="2026">2026</time>, je fais tourner chaque jour alfred, un agent qui tient la logistique de mes projets perso. Sa mémoire vit dans git, plafonnée ; chaque erreur qu’un script peut vérifier devient un test.
 
-<div class="u-text--center">
-  <ul class="c-button-stack c-button-stack--center u-list">
-    {%- if site.plateformes.linkedin %}
-    <li>
-      {% include components/social-link.html icon="linkedin" url=site.plateformes.linkedin.url label=site.plateformes.linkedin.libelle %}
-    </li>
-    {%- endif %}
-    {%- if site.plateformes.github %}
-    <li>
-      {% include components/social-link.html icon="github" url=site.plateformes.github.url label=site.plateformes.github.libelle %}
-    </li>
-    {%- endif %}
-  </ul>
-</div>
+LinkedIn : https://www.linkedin.com/in/nicolasjouanno/
+
+GitHub : https://github.com/jn-prod
 
 ## Outdoor — VTT & trail
 
@@ -59,12 +48,12 @@ vtt.bzh est né en 2013 d’une question simple : où rouler dimanche ?
 Puis j’ai voulu redécouvrir les sentiers autrement. C’est là que j’ai découvert le trail et commencé à prendre plaisir avec une simple paire de baskets.
 
 <p class="c-button-stack">
-  <a href="{% link events/index.html %}" class="c-button c-button--dark-outline">Événements</a>
+  <a href="README.md#événements" class="c-button c-button--dark-outline">Événements</a>
 </p>
 
 ## Sans gluten
 
-La maladie cœliaque est entrée dans notre vie familiale et a changé des gestes ordinaires : faire les courses, cuisiner ou choisir un restaurant. Le [quiz « Gluten ou pas gluten ? »](/apps/gluten-not-gluten/) est né pour rendre cette vigilance visible et plus facile à partager.
+La maladie cœliaque est entrée dans notre vie familiale et a changé des gestes ordinaires : faire les courses, cuisiner ou choisir un restaurant. Le [quiz « Gluten ou pas gluten ? »](apps/gluten-not-gluten/) est né pour rendre cette vigilance visible et plus facile à partager.
 
 ## Palmarès cycliste {#palmares}
 

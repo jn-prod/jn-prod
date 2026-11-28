@@ -1,9 +1,0 @@
----
-layout: page
----
-{{ content }}
-
-{% assign category_posts = site.categories[page.category] %}
-{% if category_posts.size > 0 %}
-  {% include components/post-list.html category=page.category %}
-{% endif %}

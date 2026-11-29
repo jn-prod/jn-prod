@@ -1,11 +1,10 @@
----
-title: Pourquoi tombons-nous ?
-description: "Cyclo-cross à 15 ans, cyclisme professionnel, chutes et reconversions : un récit en quatre chapitres sur les épreuves qui forgent un sportif."
-image: /images/posts/route-de-montagne.jpg
-image_alt: "Route de montagne longeant des falaises de roche rouge au soleil"
-tags:
-  - outdoor
----
+# Pourquoi tombons-nous ?
+
+*14 décembre 2018*
+
+![Route de montagne longeant des falaises de roche rouge au soleil](../images/posts/route-de-montagne.jpg)
+
+*Cyclo-cross à 15 ans, cyclisme professionnel, chutes et reconversions : un récit en quatre chapitres sur les épreuves qui forgent un sportif.*
 
 ## Chapitre 1 : Une adolescence dans les sous-bois
 

@@ -1,9 +1,8 @@
----
-title: "Galette sans gluten : ce que rembourse réellement l’Assurance Maladie"
-description: "La galette des rois sans gluten est-elle remboursée ? Les faits sur la prise en charge liée à la maladie cœliaque, loin du bad buzz."
-tags:
-  - nutrition
----
+# Galette sans gluten : ce que rembourse réellement l’Assurance Maladie
+
+*15 janvier 2026*
+
+*La galette des rois sans gluten est-elle remboursée ? Les faits sur la prise en charge liée à la maladie cœliaque, loin du bad buzz.*
 
 Hier, j’ai signalé, via les outils dédiés des plateformes, plusieurs prises de parole que j’estime relever de la désinformation :
 

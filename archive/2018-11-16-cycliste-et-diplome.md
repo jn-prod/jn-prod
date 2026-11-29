@@ -1,15 +1,9 @@
----
-layout: post
-title: "#27 - Doit-on avoir le BAC pour être cycliste ?"
-date: 2018-11-16 09:00:00.000000000 +02:00
-type: post
+# #27 - Doit-on avoir le BAC pour être cycliste ?
 
-author: nicolas
-image: /images/posts/bac.png
-image_alt: "Le mot BAC au-dessus d'une barre de chargement à moitié remplie"
-tags:
-  - outdoor
----
+*16 novembre 2018*
+
+![Le mot BAC au-dessus d'une barre de chargement à moitié remplie](../images/posts/bac.png)
+
 <em>La réponse donnée par les parents à toutes les lubis d'adolescent est toujours la même: "passe ton BAC et après on verra". Les sportifs en herbe n'y échappent pas ! J'ai eu la chance de passer mon BAC en "sport-étude", puis mon BTS de la même manière. Au final, j'ai un BTS et j'ai été cycliste professionnel. En quoi mon BTS m'a servie pour être cycliste?</em>
 
 Je suis entrée au "sport-étude" de "Lorient Bretagne Sud" lors de ma deuxième seconde. Oui, j'ai "retapé" et j'assume. D'ailleurs, je dois vous dire que ce fut plus une chance qu'un échec. En effet, à l'époque de ma première seconde je voulais m'orienter vers le dessin industriel. L'équation de la réflexion était simple, j'aimais le dessin, j'aimais le vélo et l'univers matériel qui en découlais. Du coup, avec les copains nous passions plus de temps à dessiner des vélos sur bancs d'école qu'à écouter les profs. Une réflexion bien trop court-termiste qui m'a amené à redoubler.

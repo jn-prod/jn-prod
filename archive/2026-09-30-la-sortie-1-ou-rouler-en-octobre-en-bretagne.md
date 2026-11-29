@@ -1,13 +1,13 @@
----
-title: Des sorties solidaires sur les chemins bretons
-description: 31 randonnées annoncées, des rendez-vous solidaires pour Octobre Rose et une journée de marche à Brocéliande.
-image: /images/posts/broceliande-siege-de-merlin.jpg
-image_alt: Vue depuis une dalle rocheuse sur une vallée couverte de forêt, sous un ciel bleu sans nuage.
-image_caption: "[Paimpont](https://maps.app.goo.gl/zQG3AtCYShfiXrZr5?g_st=ic), le 5 juillet 2026. Une journée à marcher dans la forêt de Brocéliande, sur les traces du siège de Merlin. Fujifilm X70 © Nicolas Jouanno."
-permalink: /la-sortie/2026-10/
-tags:
-  - outdoor
----
+# Des sorties solidaires sur les chemins bretons
+
+*30 septembre 2026*
+
+![Vue depuis une dalle rocheuse sur une vallée couverte de forêt, sous un ciel bleu sans nuage.](../images/posts/broceliande-siege-de-merlin.jpg)
+
+[Paimpont](https://maps.app.goo.gl/zQG3AtCYShfiXrZr5?g_st=ic), le 5 juillet 2026. Une journée à marcher dans la forêt de Brocéliande, sur les traces du siège de Merlin. Fujifilm X70 © Nicolas Jouanno.
+
+*31 randonnées annoncées, des rendez-vous solidaires pour Octobre Rose et une journée de marche à Brocéliande.*
+
 Salut,
 
 J’ai lancé [vtt.bzh](/events/) en 2013 pour répondre à une question simple : où rouler dimanche ?

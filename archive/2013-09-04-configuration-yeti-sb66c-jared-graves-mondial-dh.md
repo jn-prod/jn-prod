@@ -1,11 +1,10 @@
----
-title: La configuration du Yeti SB66C de Jared Graves au Mondial de DH 2013
-description: "Au championnat du monde de DH de Pietermaritzburg, Jared Graves choisit son VTT d'enduro, le Yeti SB66C. Décryptage d'un pari technique payant : médaille de bronze."
-tags:
-  - outdoor
-image: /images/posts/5022a-0k5y25fuce70omq-h.jpg
-image_alt: Yeti SB66C de Jared Graves au championnat du monde de descente à Pietermaritzburg
----
+# La configuration du Yeti SB66C de Jared Graves au Mondial de DH 2013
+
+*4 septembre 2013*
+
+![Yeti SB66C de Jared Graves au championnat du monde de descente à Pietermaritzburg](../images/posts/5022a-0k5y25fuce70omq-h.jpg)
+
+*Au championnat du monde de DH de Pietermaritzburg, Jared Graves choisit son VTT d'enduro, le Yeti SB66C. Décryptage d'un pari technique payant : médaille de bronze.*
 
 <em>Crédit photo : page Facebook Yeti Cycles.</em>
 

@@ -1,10 +1,3 @@
----
-layout: page
-title: "Mentions légales et confidentialité"
-description: "Informations légales et politique de confidentialité de nicolasjouanno.com."
-permalink: /mentions-legales/
----
-
 # Mentions légales et confidentialité
 
 _Dernière mise à jour : novembre 2026._

@@ -1,15 +1,9 @@
----
-layout: post
-title: "#14 - Pourquoi j’ai codé mon premier site web dynamique en NodeJS, de A à Z."
-date: 2017-10-30 06:01:00.000000000 +01:00
-type: post
-image: /images/posts/d5fc1-15p2d6fclh0dt9hc4wri4hw.jpeg
-image_alt: "Tasse de café devant un ordinateur portable affichant du code"
+# #14 - Pourquoi j’ai codé mon premier site web dynamique en NodeJS, de A à Z.
 
-author: nicolas
-tags:
-  - work
----
+*30 octobre 2017*
+
+![Tasse de café devant un ordinateur portable affichant du code](../images/posts/d5fc1-15p2d6fclh0dt9hc4wri4hw.jpeg)
+
 <em>Si je m’amuse du développement front-end d’un site internet, mixant : HTML, CSS et JavaScript, me lancer dans le développement back-end fait naître chez moi d’avantage de questions, de l’apprentissage de langages à la gestion de bases données en passant par l’utilisation de framework.</em>
 <hr />
 
@@ -27,7 +21,6 @@ Seulement voilà, au moment ou je me pose la question, je ne sais pas coder cot�
 
 J’ai fait le choix de rester sur un langage que je connaissais : le JavaScript, pour écrire rapidement les premières lignes de code, avoir mes premier succès pour garder la motivation et éviter une gymnastique de langage front-end / back-end.
 <hr />
-
 
 ## NodeJS: npm install
 <figure class="wp-caption"><img src="../images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg" alt="Node JS" />
@@ -54,7 +47,6 @@ Grâce à la bibliothèque disponible pour NodeJS: NPM, j’ai pu intégrer et g
 
 Les packages disponibles sous NodeJS ont été d’une grande utilité et leur documentation suffisamment accessible et étayée pour en simplifier l’intégration. L‘incontournable reste, selon moi, le choix du package de templating. J’ai opté pour «handlebars», s’il n’est pas le moins verbeux, le fait qu’il reprenne la structure HTML m’a permis de l’utiliser rapidement. Pour stabiliser l’app et gérer les erreurs (non pris en charge nativement par NodeJS), j’utilise le package PM2. Bluebird est très pratique pour gérer les promise et rendre synchrone les taches asynchrones sans callback hell.
 <hr />
-
 
 ## MongoDB la base de donnée NoSQL
 <figure class="wp-caption"><img src="../images/posts/16e54-1ta4qkthto-rmupnr08mbg.jpeg" alt="MongoDB" />

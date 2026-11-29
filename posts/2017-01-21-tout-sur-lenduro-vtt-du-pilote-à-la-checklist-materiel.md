@@ -1,12 +1,10 @@
----
-permalink: "/enduro-vtt-pilote-checklist-materiel.html"
-title: "GUIDE: L'enduro VTT de A à Z."
-description: "Tout savoir sur la discipline la plus complête du VTT: l'enduro. Sa définition, son équipement et quelques conseils."
-tags:
-  - outdoor
-image: /images/posts/p5pb12718966.jpg
-image_alt: "Pilote d'enduro en maillot jaune et casque intégral qui enroule un virage poussiéreux, rubalise de course en arrière-plan."
----
+# GUIDE: L'enduro VTT de A à Z.
+
+*21 janvier 2017*
+
+![Pilote d'enduro en maillot jaune et casque intégral qui enroule un virage poussiéreux, rubalise de course en arrière-plan.](../images/posts/p5pb12718966.jpg)
+
+*Tout savoir sur la discipline la plus complête du VTT: l'enduro. Sa définition, son équipement et quelques conseils.*
 
 ## Au programme :
 

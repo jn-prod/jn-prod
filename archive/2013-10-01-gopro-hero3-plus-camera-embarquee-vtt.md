@@ -1,16 +1,14 @@
----
-title: "GoPro HERO3+ : la caméra embarquée plus petite et plus légère"
-description: "Avant-première de la GoPro HERO3+ Black Edition : plus compacte, plus légère, mode SuperView, Auto Low Light et meilleure autonomie. Le détail des nouveautés."
-tags:
-  - outdoor
-image: /images/posts/a074c-0l8pyjzfrgkyirwve.jpg
-image_alt: GoPro HERO3+, plus petite et plus légère
----
+# GoPro HERO3+ : la caméra embarquée plus petite et plus légère
+
+*1 octobre 2013*
+
+![GoPro HERO3+, plus petite et plus légère](../images/posts/a074c-0l8pyjzfrgkyirwve.jpg)
+
+*Avant-première de la GoPro HERO3+ Black Edition : plus compacte, plus légère, mode SuperView, Auto Low Light et meilleure autonomie. Le détail des nouveautés.*
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/3wbvpOIIBQA" title="GoPro HERO3+" frameborder="0" allowfullscreen></iframe>
 
 Une information toute fraîche : **GoPro** lance une nouvelle gamme de **caméras embarquées**, la **HERO3+**, avec des innovations qui vont une nouvelle fois faire évoluer le monde des caméras d'action.
-
 
 ## GoPro HERO3+ Black Edition : les nouveautés
 

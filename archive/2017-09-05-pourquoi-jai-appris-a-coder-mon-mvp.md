@@ -1,19 +1,9 @@
----
-redirect_from:
-    - "/hacker-la-formation-en-ligne-du-wagon-cest-possible.html"
-    - "/pourquoi-jai-code-mon-premier-site-web-dynamique-en-nodejs-de-0-a-1.html"
-    - "/en-2017-je-serai-grand-et-product-manager.html"
-layout: post
-title: "MVP, sujet de Growth hacking ou Product management ? A coder."
-date: 2017-09-05 17:17:22.000000000 +02:00
-type: post
-image: /images/posts/ee0f0-1runhnmhrsyxmx90d-rppoa.jpeg
-image_alt: "Développeur au clavier devant un écran affichant du code, sur un bureau en bois"
+# MVP, sujet de Growth hacking ou Product management ? A coder.
 
-author: nicolas
-tags:
-  - work
----
+*5 septembre 2017*
+
+![Développeur au clavier devant un écran affichant du code, sur un bureau en bois](../images/posts/ee0f0-1runhnmhrsyxmx90d-rppoa.jpeg)
+
 ##
 
 <em>Dix ans après mon dernier diplôme, je continue de me former et d’apprendre <strong>tous les</strong> jours. Qu’<strong>il s’agisse</strong> de se perfectionner, mettre à jour une compétence ou en acquérir de nouvelles : le Marketing, le Design et la <strong><em>Tech</em></strong> sont <strong>des domaines qui me passionnent</strong> au point que leur apprentissage est naturel. Je me <em>qualifierais</em> plus <strong>d’</strong>autodidacte que d’un résultat des bancs de l’école.</em>
@@ -199,7 +189,6 @@ Seulement voilà, au moment ou je me pose la question, je ne sais pas coder cot�
 J’ai fait le choix de rester sur un langage que je connaissais : le JavaScript, pour écrire rapidement les premières lignes de code, avoir mes premier succès pour garder la motivation et éviter une gymnastique de langage front-end / back-end.
 <hr />
 
-
 ### NodeJS: npm install
 <figure class="wp-caption"><img src="../images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg" alt="Node JS" />
 <figcaption class="wp-caption-text">Node JS</figcaption>
@@ -225,7 +214,6 @@ Grâce à la bibliothèque disponible pour NodeJS: NPM, j’ai pu intégrer et g
 
 Les packages disponibles sous NodeJS ont été d’une grande utilité et leur documentation suffisamment accessible et étayée pour en simplifier l’intégration. L‘incontournable reste, selon moi, le choix du package de templating. J’ai opté pour «handlebars», s’il n’est pas le moins verbeux, le fait qu’il reprenne la structure HTML m’a permis de l’utiliser rapidement. Pour stabiliser l’app et gérer les erreurs (non pris en charge nativement par NodeJS), j’utilise le package PM2. Bluebird est très pratique pour gérer les promise et rendre synchrone les taches asynchrones sans callback hell.
 <hr />
-
 
 ### MongoDB la base de donnée NoSQL
 <figure class="wp-caption"><img src="../images/posts/16e54-1ta4qkthto-rmupnr08mbg.jpeg" alt="MongoDB" />

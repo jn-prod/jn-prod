@@ -1,15 +1,9 @@
----
-layout: post
-title: "#33 - 2018 dans le rétro, place aux projets 2019"
-date: 2019-01-11 09:00:00.000000000 +02:00
-type: post
+# #33 - 2018 dans le rétro, place aux projets 2019
 
-author: nicolas
-image: /images/posts/47693920_108418453459539_8663860552478568136_n.jpg
-image_alt: "Enregistreur audio et micro posés sur un bureau, à côté d'un ordinateur portable"
-tags:
-  - work
----
+*11 janvier 2019*
+
+![Enregistreur audio et micro posés sur un bureau, à côté d'un ordinateur portable](../images/posts/47693920_108418453459539_8663860552478568136_n.jpg)
+
 <em>Comme beaucoup d'entre vous, je fais le point sur mes projets deux fois par an: la rentrée scolaire (bien que n'étant plus sur les bancs de l'école depuis longtemps) et à la nouvelle année. Et de la même manière que j'aime me fixer des objectifs sportifs, ce sont les moments où je redéfinis les objectifs de mes projets.</em>
 
 ## Les raccourcis :

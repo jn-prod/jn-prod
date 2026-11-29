@@ -1,11 +1,10 @@
----
-title: Vélo, Boulot, Dodo
-description: "Aller travailler à vélo chaque matin : les bienfaits du vélo-taf sur le moral et la santé, à travers deux ans de pratique quotidienne sur le canal de Pontivy."
-tags:
-  - outdoor
-image: /images/posts/tshirt_velo-boulot-dodo.png
-image_alt: "Homme debout contre un mur gris, un vélo de ville à la main, vêtu d'un t-shirt imprimé « Vélo boulot dodo »."
----
+# Vélo, Boulot, Dodo
+
+*30 novembre 2018*
+
+![Homme debout contre un mur gris, un vélo de ville à la main, vêtu d'un t-shirt imprimé « Vélo boulot dodo ».](../images/posts/tshirt_velo-boulot-dodo.png)
+
+*Aller travailler à vélo chaque matin : les bienfaits du vélo-taf sur le moral et la santé, à travers deux ans de pratique quotidienne sur le canal de Pontivy.*
 
 <em>Tu connais sûrement plus la citation "Métro, Boulot, Dodo" que je me suis ré-approprié. Depuis que j'habite à Pontivy, j'ai la chance de pouvoir aller tous les jours au boulot à vélo, parcourant les 2km500 séparant mon domicile du bureau, en longeant le canal, quatre fois par jour. Fraîchement l'hiver et chaudement l'été, tu me croiras, ou non, mais prendre le vélo conditionne une bonne journée!</em>
 

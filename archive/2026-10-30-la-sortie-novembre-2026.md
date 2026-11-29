@@ -1,14 +1,12 @@
----
-title: "Le dossard n’est pas la destination"
-description: "Onze rendez-vous en novembre, et presque partout le même choix : la distance se décide le matin, à la table d’inscription."
-permalink: /la-sortie/2026-11/
-image: /images/posts/la-rioja-pente-moussue.jpg
-image_alt: "Pente d’herbe et de mousse parsemée de pierres plates grises, entre deux rideaux de feuillus, qui monte vers une trouée de ciel. Une branche morte traverse le premier plan."
-image_caption: "La Rioja (Espagne), le 13 août 2026. Une randonnée dans les massifs, au lendemain de l’éclipse solaire. Fujifilm X70 © Nicolas Jouanno."
-pin: true
-tags:
-  - outdoor
----
+# Le dossard n’est pas la destination
+
+*30 octobre 2026*
+
+![Pente d’herbe et de mousse parsemée de pierres plates grises, entre deux rideaux de feuillus, qui monte vers une trouée de ciel. Une branche morte traverse le premier plan.](../images/posts/la-rioja-pente-moussue.jpg)
+
+La Rioja (Espagne), le 13 août 2026. Une randonnée dans les massifs, au lendemain de l’éclipse solaire. Fujifilm X70 © Nicolas Jouanno.
+
+*Onze rendez-vous en novembre, et presque partout le même choix : la distance se décide le matin, à la table d’inscription.*
 
 Bonjour,
 

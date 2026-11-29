@@ -1,14 +1,10 @@
----
-title: "Où randonner en VTT en Bretagne ? Circuits et randonnées organisées"
-description: "Circuits VTT en Bretagne par région : Finistère, Morbihan, Côtes-d'Armor, Ille-et-Vilaine. 9 espaces VTT FFC labellisés et calendrier des randonnées organisées."
-tags:
-  - outdoor
-image: /images/posts/bf91f-04tn2madty8ffu2ug.jpg
-image_alt: "Trois vététistes, de dos, montent un sentier à travers une lande d'herbes sèches et de bruyère, vers une butte rocheuse."
-events_callout:
-  title: "Randos à venir"
-  text: "Les randos et les rendez-vous outdoor ouverts à tous qu'on m'envoie, avec la date, le lieu et le lien."
----
+# Où randonner en VTT en Bretagne ? Circuits et randonnées organisées
+
+*30 mars 2016*
+
+![Trois vététistes, de dos, montent un sentier à travers une lande d'herbes sèches et de bruyère, vers une butte rocheuse.](../images/posts/bf91f-04tn2madty8ffu2ug.jpg)
+
+*Circuits VTT en Bretagne par région : Finistère, Morbihan, Côtes-d'Armor, Ille-et-Vilaine. 9 espaces VTT FFC labellisés et calendrier des randonnées organisées.*
 
 <em>En 2015, les différentes épreuves des Roc’h des monts d’Arrée totalisaient plus de 6200 VTTisites au départ du Huelgouat, Bretagne. Ce rassemblement, point d’orgue de la saison des randos en Bretagne, permet aux VTTistes de tous âges de s’exprimer à leur niveau sur des distances allant jusqu’à 120 kilomètres. Une goutte d’eau dans l’Océan si l’on sait qu’en Bretagne, chaque week-end, ce sont plus d’une dizaine de randonnées VTT qui ont Lieu.</em>
 

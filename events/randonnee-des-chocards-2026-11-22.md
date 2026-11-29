@@ -1,11 +1,10 @@
----
-title: "Randonnée des chocards"
-event_date: 2026-11-22
-discipline: "VTT"
-lieu: "Yffiniac (22)"
-zone: "Côtes-d'Armor"
-club: "AC Yffiniac"
-tarif: "9 €"
-horaire: "de 8h à 9h45"
-lien: "https://amicalecycloyffiniac.sportsregions.fr/"
----
+# Randonnée des chocards
+
+- Date : 22 novembre 2026
+- Discipline : VTT
+- Lieu : Yffiniac (22)
+- Zone : Côtes-d'Armor
+- Club : AC Yffiniac
+- Tarif : 9 €
+- Horaire : de 8h à 9h45
+- Lien : https://amicalecycloyffiniac.sportsregions.fr/

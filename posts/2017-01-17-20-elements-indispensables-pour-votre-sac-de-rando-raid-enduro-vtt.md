@@ -1,14 +1,10 @@
----
-title: "Checklist - L'équipement indispensable à avoir dans son sac à dos de VTT"
-description: "Une randonnée VTT ou de l'enduro, ça demande de la préparation et de l'équipement. Voici la liste des affaires indispensables à avoir dans ton sac à dos."
-tags:
-  - outdoor
-image: /images/posts/jervol.jpg
-image_alt: "Vététiste en tenue verte et casque intégral qui dérape dans un virage de gravier, en soulevant un nuage de poussière."
-events_callout:
-  title: "Tu prépares une rando VTT ?"
-  text: "La page Événements reprend les randos qu'on m'envoie : dates, lieux et liens. Un bon terrain pour tester ton sac."
----
+# Checklist - L'équipement indispensable à avoir dans son sac à dos de VTT
+
+*17 janvier 2017*
+
+![Vététiste en tenue verte et casque intégral qui dérape dans un virage de gravier, en soulevant un nuage de poussière.](../images/posts/jervol.jpg)
+
+*Une randonnée VTT ou de l'enduro, ça demande de la préparation et de l'équipement. Voici la liste des affaires indispensables à avoir dans ton sac à dos.*
 
 <em>L’un des plus grands plaisirs du VTT est de partir la journée, toujours plus loin, toujours plus vite dans les bois où tu ne peux aller lorsque tu es à pied. Cela signifie aussi que lorsqu’il t’arrive quelque chose, comme une blessure ou un problème mécanique, il te sera compliqué de compter sur quelqu’un d’autre que sur toi-même.</em>
 

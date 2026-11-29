@@ -1,11 +1,10 @@
----
-title: "Je porte un casque, ou comment rester en vie à vélo"
-description: "Pourquoi porter un casque à vélo et en VTT, et comment bien le régler. Les chiffres qui font réfléchir et les bons réflexes."
-tags:
-  - outdoor
-image: /images/posts/8a8fb-0hctopcasbp8taxou.jpg
-image_alt: "je porte un casque"
----
+# Je porte un casque, ou comment rester en vie à vélo
+
+*19 mars 2013*
+
+![je porte un casque](../images/posts/8a8fb-0hctopcasbp8taxou.jpg)
+
+*Pourquoi porter un casque à vélo et en VTT, et comment bien le régler. Les chiffres qui font réfléchir et les bons réflexes.*
 
 ## 4 raisons de porter un casque
 
@@ -23,7 +22,6 @@ Dans cette vidéo, **apprends à choisir et régler ton casque**. Ton casque n'a
 - Choix de la taille du casque
 - Réglage de la sangle du casque
 - Réglage du maintien occipital du casque
-
 
 ## www.jeporte1casque.com
 

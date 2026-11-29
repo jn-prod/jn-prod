@@ -1,9 +1,8 @@
----
-title: "Mercato VTT : du mouvement chez Scott et Lapierre"
-description: "Saison 2015 : Finn Iles arrive chez Lapierre Gravity Republic tandis que Blenkinsop et Ragot partent ; Van der Heijden remplace Vogel chez Scott Odlo."
-tags:
-  - outdoor
----
+# Mercato VTT : du mouvement chez Scott et Lapierre
+
+*29 octobre 2014*
+
+*Saison 2015 : Finn Iles arrive chez Lapierre Gravity Republic tandis que Blenkinsop et Ragot partent ; Van der Heijden remplace Vogel chez Scott Odlo.*
 
 ## Lapierre Gravity Republic : Finn Iles entre, Blenkinsop et Ragot sortent
 

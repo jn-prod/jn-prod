@@ -1,11 +1,10 @@
----
-title: Wordpress vs Medium
-description: "Wordpress, Medium ou Jekyll : quel outil de blogging choisir ? Comparatif des avantages, limites et cas d'usage de chaque plateforme pour créer et gérer ton blog."
-tags:
-  - work
-image: /images/posts/657b1-1tasnb14oyovxpbfjr6mg6w.png
-image_alt: "Logo de WordPress à gauche, une flèche, puis le logo de Medium à droite."
----
+# Wordpress vs Medium
+
+*26 septembre 2017*
+
+![Logo de WordPress à gauche, une flèche, puis le logo de Medium à droite.](../images/posts/657b1-1tasnb14oyovxpbfjr6mg6w.png)
+
+*Wordpress, Medium ou Jekyll : quel outil de blogging choisir ? Comparatif des avantages, limites et cas d'usage de chaque plateforme pour créer et gérer ton blog.*
 
 _J'ai commencé à bloguer à l'époque des skyblog, ensuite j'ai découvert Wordpress un outil puissant, puis Medium un outil simple. Maintenant je blog grâce à Jekyll. Voici ce que tu pourras (ou pas) faire avec chacun d'eux._
 

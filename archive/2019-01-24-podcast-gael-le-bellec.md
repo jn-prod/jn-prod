@@ -1,9 +1,8 @@
----
-title: "Podcast #1 - Gael Le Bellec, 3x champion du monde de duathlon"
-description: "Podcast avec Gaël Le Bellec, triple champion du monde de duathlon : son parcours de cycliste, sa transition au duathlon, ses doutes et ses objectifs 2019."
-tags:
-  - outdoor
----
+# Podcast #1 - Gael Le Bellec, 3x champion du monde de duathlon
+
+*24 janvier 2019*
+
+*Podcast avec Gaël Le Bellec, triple champion du monde de duathlon : son parcours de cycliste, sa transition au duathlon, ses doutes et ses objectifs 2019.*
 
 <iframe title="Podcast avec Gaël Le Bellec"
   width="100%"

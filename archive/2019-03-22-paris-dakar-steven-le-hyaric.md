@@ -1,15 +1,9 @@
----
-layout: post
-title: "#35 - Paris-Dakar à vélo pour Stéven Le Hyaric"
-date: 2019-03-22 09:00:00.000000000 +02:00
-type: post
+# #35 - Paris-Dakar à vélo pour Stéven Le Hyaric
 
-author: nicolas
-image: /images/posts/steven-le-hyaric.jpg
-image_alt: "Cycliste casqué, lunettes de soleil, devant la tour Eiffel"
-tags:
-  - outdoor
----
+*22 mars 2019*
+
+![Cycliste casqué, lunettes de soleil, devant la tour Eiffel](../images/posts/steven-le-hyaric.jpg)
+
 *Aujourd'hui, découvrez le défi fou de Steven Le Hyaric, une traversée des montagnes sans moteur pour Jochen Mesle et Max Kroneck, le rapport à la compétition d'Anton Krupicka...*
 
 - Aujourd'hui, [Stéven Le Hyaric](https://twitter.com/stevenlehyaric) est presque à mi-chemin de son [Paris-Dakar à vélo sans assistance](https://www.stevenlehyaric.net/dakarecord). En attendant qu'il nous raconte cette aventure exceptionnelle, découvrez comment lui est venue ce projet des "six déserts" dans le [podcast ultra-talk](https://podtail.com/fr/podcast/podcast-ultra-talk/-10-steven-le-hyaric-j-aime-depasser-les-interdits/) d'[Arnaud Manzanini](https://twitter.com/manzaniniarnaud?lang=fr).

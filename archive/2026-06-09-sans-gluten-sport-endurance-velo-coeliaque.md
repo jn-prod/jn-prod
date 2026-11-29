@@ -1,9 +1,8 @@
----
-title: "Sans gluten et sport d’endurance : mon expérience de cycliste et parent"
-description: "Ancien cycliste professionnel et parent d’un enfant cœliaque, je croise nutrition d’endurance et sans gluten au quotidien, sans promesse miracle."
-tags:
-  - nutrition
----
+# Sans gluten et sport d’endurance : mon expérience de cycliste et parent
+
+*9 juin 2026*
+
+*Ancien cycliste professionnel et parent d’un enfant cœliaque, je croise nutrition d’endurance et sans gluten au quotidien, sans promesse miracle.*
 
 J'ai vécu deux rapports très différents à l'assiette. Pendant mes années de cycliste professionnel, tout tournait autour du carburant : combien de glucides, à quel moment, pour tenir le watt sur la durée. Aujourd'hui, en tant que **parent d'un enfant cœliaque**, je lis chaque étiquette avec la même rigueur — mais pour une autre raison : éviter le moindre gramme de gluten.
 

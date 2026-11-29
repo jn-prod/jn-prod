@@ -1,11 +1,10 @@
----
-title: "Plan d'entraînement VTT n°1 : ta rando de 40 km en 2 h"
-description: "Un plan d'entraînement VTT sur la semaine pour gagner en endurance et en force explosive, et boucler ta rando de 40 km en 2 h."
-tags:
-  - outdoor
-image: /images/posts/d8edb-0mw_03xhl0mtujzgh.jpg
-image_alt: "Un cardiofréquencemètre avec cadence"
----
+# Plan d'entraînement VTT n°1 : ta rando de 40 km en 2 h
+
+*17 février 2014*
+
+![Un cardiofréquencemètre avec cadence](../images/posts/d8edb-0mw_03xhl0mtujzgh.jpg)
+
+*Un plan d'entraînement VTT sur la semaine pour gagner en endurance et en force explosive, et boucler ta rando de 40 km en 2 h.*
 
 ## Prérequis
 
@@ -15,7 +14,6 @@ image_alt: "Un cardiofréquencemètre avec cadence"
 **Matériel nécessaire :**
 
 - Un **cardiofréquencemètre**.
-
 
 - Un **home-trainer**.
 

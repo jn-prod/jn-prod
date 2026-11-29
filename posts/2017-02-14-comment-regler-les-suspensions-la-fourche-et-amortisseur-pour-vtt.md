@@ -1,14 +1,10 @@
----
-title: "Régler les suspensions de son VTT : fourche et amortisseur"
-description: "SAG, compression, blocage, détente : l’ordre et la méthode pour régler la fourche et l’amortisseur de son VTT, et que faire si le blocage ne marche plus."
-tags:
-  - outdoor
-image: /images/posts/a3d50-0omp6q8ru_v_v0drm.jpg
-image_alt: "Pompe haute pression pour suspension RockShox"
-events_callout:
-  title: "Prêt à tester tes réglages ?"
-  text: "La page Événements reprend les randos qu'on m'envoie, de quoi valider tes réglages de fourche et d’amortisseur sur de vrais chemins."
----
+# Régler les suspensions de son VTT : fourche et amortisseur
+
+*14 février 2017*
+
+![Pompe haute pression pour suspension RockShox](../images/posts/a3d50-0omp6q8ru_v_v0drm.jpg)
+
+*SAG, compression, blocage, détente : l’ordre et la méthode pour régler la fourche et l’amortisseur de son VTT, et que faire si le blocage ne marche plus.*
 
 XC, marathon, enduro, DH, de 100 à 200 mm de débattement et plus : presque tous nos VTT ont une fourche télescopique, et souvent un amortisseur. Un tout-suspendu gagne en stabilité, en confort et en adhérence, à condition que ses suspensions soient bien réglées. Voici une méthode simple pour régler la fourche et l’amortisseur de ton VTT.
 

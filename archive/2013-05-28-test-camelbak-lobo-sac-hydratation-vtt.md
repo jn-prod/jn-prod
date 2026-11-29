@@ -1,12 +1,10 @@
----
-title: "Test du Camelbak Lobo : le sac d'hydratation polyvalent pour le VTT"
-description: "Test du sac d'hydratation Camelbak Lobo en VTT : caractéristiques, confort, poche à eau, ce qu'on a aimé et moins aimé."
-tags:
-  - outdoor
-image: /images/posts/1ec09-0r4e75xjf9inhwb23.png
-image_alt: Test du Camelbak Lobo
----
+# Test du Camelbak Lobo : le sac d'hydratation polyvalent pour le VTT
 
+*28 mai 2013*
+
+![Test du Camelbak Lobo](../images/posts/1ec09-0r4e75xjf9inhwb23.png)
+
+*Test du sac d'hydratation Camelbak Lobo en VTT : caractéristiques, confort, poche à eau, ce qu'on a aimé et moins aimé.*
 
 Avec l'arrivée des beaux jours, les randos qui se rallongent et les raids qui se profilent, je me suis dit qu'un petit test de **Camelbak** pouvait être une bonne idée. J'ai choisi un format intermédiaire qui convient à toutes les pratiques — XC, rando, raids, enduro — : le **Camelbak Lobo**.
 

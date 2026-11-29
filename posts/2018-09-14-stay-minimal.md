@@ -1,11 +1,10 @@
----
-title: Coder son MVP, sujet de Growth hacking ou de Product management ?
-description: "Comment coder son premier MVP : retour d'expérience entre growth hacking et product management, avec les leçons tirées d'un parcours autodidacte."
-tags:
-  - work
-image: /images/posts/maxresdefault.jpg
-image_alt: "Logo « #STAYMINIMAL » en lettres blanches dans un disque noir."
----
+# Coder son MVP, sujet de Growth hacking ou de Product management ?
+
+*14 septembre 2018*
+
+![Logo « #STAYMINIMAL » en lettres blanches dans un disque noir.](../images/posts/maxresdefault.jpg)
+
+*Comment coder son premier MVP : retour d'expérience entre growth hacking et product management, avec les leçons tirées d'un parcours autodidacte.*
 
 ## A la rencontre du growth hacking
 

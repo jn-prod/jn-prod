@@ -1,11 +1,10 @@
----
-title: Pourquoi les étirements sont essentiels pour le VTT
-description: À quoi servent vraiment les étirements en VTT, leurs précautions d'usage et une séance type pour gagner en souplesse.
-tags:
-  - outdoor
-image: /images/posts/fdb77-0homugubvczfir3sy.jpg
-image_alt: Les bienfaits des étirements
----
+# Pourquoi les étirements sont essentiels pour le VTT
+
+*24 octobre 2013*
+
+![Les bienfaits des étirements](../images/posts/fdb77-0homugubvczfir3sy.jpg)
+
+*À quoi servent vraiment les étirements en VTT, leurs précautions d'usage et une séance type pour gagner en souplesse.*
 
 ## « Un peu de souplesse ! »
 
@@ -29,7 +28,6 @@ L'**étirement** est une pratique qui t'aide à **développer la souplesse** de 
 **ATTENTION** : des **étirements** réalisés sans respecter ces **précautions** peuvent causer des **blessures** sévères, voire définitives. Chaque individu a une **souplesse** qui lui est propre. De façon générale, les femmes sont souvent plus souples que les hommes, et les enfants que les adultes.
 
 ## Le VTT et les étirements
-
 
 XC, DH, enduro, freeride, dirt, park… Le VTT est composé d'une pléiade de disciplines, toutes exigeantes pour l'organisme. Chutes, courbatures, problèmes de position, activité intensive, préparation d'événements : beaucoup de facteurs peuvent entraîner **fatigue musculaire**, **traumatismes** et **micro-traumatismes**. Améliorer ta **souplesse** grâce à une pratique régulière des **étirements** ne pourra que servir ta pratique et augmenter ton plaisir, quel que soit ton niveau.
 

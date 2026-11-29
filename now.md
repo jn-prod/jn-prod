@@ -1,12 +1,3 @@
----
-layout: page
-title: En ce moment
-description: "Ce qui occupe Nicolas Jouanno en ce moment : La Sortie, les événements et ce site."
-permalink: /now/
-status: l’édition de décembre de La Sortie
-updated: 2026-11-10
----
-
 # En ce moment
 
 _Mis à jour le 10/11/2026._

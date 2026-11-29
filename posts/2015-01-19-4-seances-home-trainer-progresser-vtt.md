@@ -1,11 +1,10 @@
----
-title: "4 séances de home-trainer pour progresser en VTT"
-description: "Quatre séances de home-trainer (pédalage, force, foncier, PMA, sprint) pour progresser en VTT, même quand la météo te garde à la maison."
-tags:
-  - outdoor
-image: /images/posts/d379f-0z0tfhj6okz30ro44.jpg
-image_alt: "Entraînement VTT sur home-trainer"
----
+# 4 séances de home-trainer pour progresser en VTT
+
+*19 janvier 2015*
+
+![Entraînement VTT sur home-trainer](../images/posts/d379f-0z0tfhj6okz30ro44.jpg)
+
+*Quatre séances de home-trainer (pédalage, force, foncier, PMA, sprint) pour progresser en VTT, même quand la météo te garde à la maison.*
 
 ## Comment le home-trainer rend ton entraînement plus efficace
 
@@ -20,7 +19,6 @@ Il te permet de combler des **carences physiques et cardiaques** pour être plus
 - la capacité aérobie ;
 - la force explosive (PMA) ;
 - la puissance.
-
 
 Notre coach **Tristan Le Corvec** te propose quatre entraînements, parmi ces cinq filières, pour progresser, être plus compétitif ou simplement garder la forme.
 

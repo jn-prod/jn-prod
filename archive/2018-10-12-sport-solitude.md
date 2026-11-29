@@ -1,11 +1,10 @@
----
-title: Sport et solitude, tout est dit non ?
-description: "Le sport comme rendez-vous avec soi-même : réflexion sur la solitude en cyclisme, surf et running, entre liberté apprivoisée et dépassement de soi."
-image: /images/posts/living-alone.jpg
-image_alt: "Silhouette d'un homme poussant son vélo dans une rue la nuit, en noir et blanc"
-tags:
-  - outdoor
----
+# Sport et solitude, tout est dit non ?
+
+*12 octobre 2018*
+
+![Silhouette d'un homme poussant son vélo dans une rue la nuit, en noir et blanc](../images/posts/living-alone.jpg)
+
+*Le sport comme rendez-vous avec soi-même : réflexion sur la solitude en cyclisme, surf et running, entre liberté apprivoisée et dépassement de soi.*
 
 <em>Je ne me suis jamais senti aussi seul que sur mon vélo, mon surf ou avec mes baskets. Le sport, c'est aussi ça: la solitude. Lorsque j'étais cycliste professionnel, une sitation ma marqué, au point que je m'en souvient encore aujourd'hui ... onze années après! </em>
 

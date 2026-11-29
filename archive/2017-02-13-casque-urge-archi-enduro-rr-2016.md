@@ -1,16 +1,14 @@
----
-title: Présentation du casque Urge Archi-Enduro RR
-description: "Le premier casque d'enduro de compétition d'Urge, en version RR (Race Ready) : fibre de verre et de lin, 990 g, mentonnière travaillée, champ de vision élargi."
-tags:
-  - outdoor
-image: /images/posts/a88c2-0b7px9w1n1pvqexaf.jpg
-image_alt: Casque Urge Archi-Enduro RR
----
+# Présentation du casque Urge Archi-Enduro RR
+
+*13 février 2017*
+
+![Casque Urge Archi-Enduro RR](../images/posts/a88c2-0b7px9w1n1pvqexaf.jpg)
+
+*Le premier casque d'enduro de compétition d'Urge, en version RR (Race Ready) : fibre de verre et de lin, 990 g, mentonnière travaillée, champ de vision élargi.*
 
 <iframe src="https://player.vimeo.com/video/159232425" width="640" height="360" title="Urge Archi-Enduro RR" frameborder="0" allowfullscreen></iframe>
 
 ## Urge Archi-Enduro RR — 299 €
-
 
 Le premier casque d'enduro de compétition pensé par Urge Bike Products revient complètement remanié, en version **RR**. Il reprend les bases de son grand frère, agrémentées d'un **look plus agressif** et d'un design contemporain proche de l'esthétique des casques intégraux.
 

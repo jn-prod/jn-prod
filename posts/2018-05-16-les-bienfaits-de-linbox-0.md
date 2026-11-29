@@ -1,11 +1,10 @@
----
-title: Les bienfaits de l’inbox 0
-description: "L’inbox 0 transforme ton rapport aux emails : découvre comment cette méthode de productivité simple permet de commencer chaque journée l’esprit libre."
-tags:
-  - work
-image: /images/posts/e0a38-10yto40xd793dweahzoxsta.jpeg
-image_alt: "Piles de dossiers papier entassées sur un bureau ; derrière, une personne se tient la tête."
----
+# Les bienfaits de l’inbox 0
+
+*16 mai 2018*
+
+![Piles de dossiers papier entassées sur un bureau ; derrière, une personne se tient la tête.](../images/posts/e0a38-10yto40xd793dweahzoxsta.jpeg)
+
+*L’inbox 0 transforme ton rapport aux emails : découvre comment cette méthode de productivité simple permet de commencer chaque journée l’esprit libre.*
 
 ## L’inbox 0, plus qu’une règle c’est un état d’esprit de productivité que j’applique au quotidien.
 

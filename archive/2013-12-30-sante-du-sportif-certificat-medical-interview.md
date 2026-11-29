@@ -1,9 +1,8 @@
----
-title: "Santé du sportif et certificat médical : le point avec le médecin"
-description: "Visite médicale annuelle, certificat de non contre-indication, suivi du sportif : entretien avec le Dr Benoît Tanguy sur l'intérêt du contrôle médical."
-tags:
-  - nutrition
----
+# Santé du sportif et certificat médical : le point avec le médecin
+
+*30 décembre 2013*
+
+*Visite médicale annuelle, certificat de non contre-indication, suivi du sportif : entretien avec le Dr Benoît Tanguy sur l'intérêt du contrôle médical.*
 
 Plusieurs lecteurs ont répondu à l'enquête sur les licences de vélo. Quand la moitié des répondants sont non-licenciés mais annoncent vouloir prendre une licence, et que la suppression de la visite médicale pour la validation des licences est régulièrement évoquée, la question du suivi médical mérite qu'on s'y arrête.
 

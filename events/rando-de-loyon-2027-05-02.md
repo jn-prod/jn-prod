@@ -1,8 +1,7 @@
----
-title: "Rando de Loyon"
-event_date: 2027-05-02
-discipline: "VTT"
-lieu: "Porcaro (56)"
-zone: "Morbihan"
-club: "Les Randonneurs de Loyon"
----
+# Rando de Loyon
+
+- Date : 2 mai 2027
+- Discipline : VTT
+- Lieu : Porcaro (56)
+- Zone : Morbihan
+- Club : Les Randonneurs de Loyon

@@ -1,12 +1,10 @@
----
-permalink: "/choisir-pedales-vtt-automatique-ou-plates.html"
-title: "Comment choisir entre pédales automatiques et plates de VTT ?"
-description: "Le guide ultime pour faire son choix entre les pédales plates et les pédales automatiques en VTT."
-tags:
-  - outdoor
-image: /images/posts/ccs-62657-0-58346000-1479391864.jpg
-image_alt: "Gros plan sur le pédalier d'un VTT de descente Santa Cruz, avec son amortisseur à ressort orange et une pédale plate au premier plan."
----
+# Comment choisir entre pédales automatiques et plates de VTT ?
+
+*29 janvier 2017*
+
+![Gros plan sur le pédalier d'un VTT de descente Santa Cruz, avec son amortisseur à ressort orange et une pédale plate au premier plan.](../images/posts/ccs-62657-0-58346000-1479391864.jpg)
+
+*Le guide ultime pour faire son choix entre les pédales plates et les pédales automatiques en VTT.*
 
 ## Au programme
 

@@ -1,11 +1,10 @@
----
-title: Test de la tige de selle telescopique Rockshox Reverb
-description: Quels sont les avantages d'une tige de selle télescopique ? Pourquoi avoir choisi le Rockshox Reverb ? Voici, le test.
-tags:
-  - outdoor
-image: /images/posts/Rockshox-Reverb_dropper-seatpost_updates_5_detail.jpg
-image_alt: "Tige de selle télescopique RockShox Reverb montée sur un VTT, vue de dessus avec sa selle, sur fond de gravier."
----
+# Test de la tige de selle telescopique Rockshox Reverb
+
+*8 février 2017*
+
+![Tige de selle télescopique RockShox Reverb montée sur un VTT, vue de dessus avec sa selle, sur fond de gravier.](../images/posts/Rockshox-Reverb_dropper-seatpost_updates_5_detail.jpg)
+
+*Quels sont les avantages d'une tige de selle télescopique ? Pourquoi avoir choisi le Rockshox Reverb ? Voici, le test.*
 
 <em>Une Tige de selle télescopique à quoi ça sert? La tige de selle télescopique, un accessoire de mode ou l’arme ultime dans les passages techniques?</em>
 

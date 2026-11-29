@@ -1,15 +1,9 @@
----
-layout: post
-title: "#26 - Commencez à apprendre de votre entrainement."
-date: 2018-11-09 09:00:00.000000000 +02:00
-type: post
+# #26 - Commencez à apprendre de votre entrainement.
 
-author: nicolas
-image: /images/posts/apprendre-de-son-entrainement.png
-image_alt: "Illustration « Apprendre de son entraînement » : tracé cardiaque entre une montre et un téléphone"
-tags:
-  - outdoor
----
+*9 novembre 2018*
+
+![Illustration « Apprendre de son entraînement » : tracé cardiaque entre une montre et un téléphone](../images/posts/apprendre-de-son-entrainement.png)
+
 <em>Vous avez dû noter mon silence de la semaine passée. Peut-être que vous pensez que c'est à cause du pont de la Toussain. Oui j'ai fait le pont ... Mais la raison est un peu plus originale. Vous ne le savez surement pas, j'écris mes articles au fil des semaines. Alors, si je vous dis que j'ai utilisé mon temps de créativité à ajouter une nouvelle fonctionnalité à l'application <a href="https://app.nicolasjouanno.com" rel="nofollow" target="_blank">feezify:me</a> vous comprendrez que je ne peux pas courir plusieurs lièvres.</em>
 
 Aujourd'hui, je n'agrafe presque plus de dossard. Alors, je ne vais pas prendre un entraineur pour suivre mon entrainement comme avant. Je connais les basics, peut-être même plus. Alors, quand je parle d'entrainement autour de moi, je me pose toujours les mêmes questions:

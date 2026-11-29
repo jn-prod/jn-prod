@@ -1,10 +1,8 @@
----
-title: La rentrée des randonnées en Bretagne
-description: À la rentrée, les chemins bretons retrouvent les randonnées VTT, le gravel et les premières nocturnes.
-permalink: /la-sortie/2026-08/
-tags:
-  - outdoor
----
+# La rentrée des randonnées en Bretagne
+
+*28 août 2026*
+
+*À la rentrée, les chemins bretons retrouvent les randonnées VTT, le gravel et les premières nocturnes.*
 
 > Cette édition a été envoyée initialement comme agenda mensuel de vtt.bzh. Elle est conservée ici dans les archives de La Sortie ; les événements et informations correspondent à août 2026.
 

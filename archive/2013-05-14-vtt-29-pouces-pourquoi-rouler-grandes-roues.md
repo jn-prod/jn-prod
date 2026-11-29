@@ -1,14 +1,12 @@
----
-title: "VTT 29 pouces : pourquoi rouler en grandes roues"
-description: "Qu'est-ce qu'un VTT 29 pouces, d'où vient ce standard et quels sont ses avantages : confort, stabilité, rendement."
-tags:
-  - outdoor
-image: /images/posts/16f6b-0wdbncxwigl4kvfon.png
-image_alt: Pourquoi rouler en 29 pouces
----
+# VTT 29 pouces : pourquoi rouler en grandes roues
+
+*14 mai 2013*
+
+![Pourquoi rouler en 29 pouces](../images/posts/16f6b-0wdbncxwigl4kvfon.png)
+
+*Qu'est-ce qu'un VTT 29 pouces, d'où vient ce standard et quels sont ses avantages : confort, stabilité, rendement.*
 
 Le VTT 29 pouces est un vélo à grandes roues — oui, mais encore ? Dégrossissons ce qu'est un VTT 29 pouces et quels sont ses avantages.
-
 
 ## 1. Qu'est-ce qui définit une roue de 29 pouces ?
 

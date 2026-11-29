@@ -1,15 +1,9 @@
----
-layout: post
-title: "#18 - Le point annuel sur mes side projects."
-date: 2018-08-14 16:01:01.000000000 +02:00
-type: post
-image: /images/posts/bb521-1zb2niurufsj65pccswxi7q.jpeg
-image_alt: "Tasses de café et ordinateur portable sur une table de café"
+# #18 - Le point annuel sur mes side projects.
 
-author: nicolas
-tags:
-  - work
----
+*14 août 2018*
+
+![Tasses de café et ordinateur portable sur une table de café](../images/posts/bb521-1zb2niurufsj65pccswxi7q.jpeg)
+
 <em>Avec de nombreuses remises en question, cette année a été riche en apprentissage et en recentrage.</em> 
 
 ## Apprendre pour avancer

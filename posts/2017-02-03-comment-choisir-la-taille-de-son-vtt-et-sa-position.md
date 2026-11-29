@@ -1,11 +1,10 @@
----
-title: "Comment choisir la taille de son VTT et sa position ?"
-description: "La question que tout le monde se pose: quel est la taille idéale de mon VTT ? Quel est ma position idéal?"
-tags:
-  - outdoor
-image: /images/posts/90cc1-0wscg_9_yafgnydvo.jpg
-image_alt: "L'Homme de Vitruve de Léonard de Vinci : un homme bras et jambes écartés, inscrit dans un cercle et un carré."
----
+# Comment choisir la taille de son VTT et sa position ?
+
+*3 février 2017*
+
+![L'Homme de Vitruve de Léonard de Vinci : un homme bras et jambes écartés, inscrit dans un cercle et un carré.](../images/posts/90cc1-0wscg_9_yafgnydvo.jpg)
+
+*La question que tout le monde se pose: quel est la taille idéale de mon VTT ? Quel est ma position idéal?*
 
 <em>Le choix de la taille de ton VTT est essentiel dans ta pratique, qu’elle soit loisir ou de compétition. Cela peut te permettre de gagner rapidement en efficacité sur ton VTT. De manière certaine, une meilleure position améliorera tes performances pour plusieurs raisons qui seront dévoilées plus bas.</em>
 

@@ -1,11 +1,10 @@
----
-title: "5 raisons d'adhérer à la Mountain Bikers Foundation (MBF)"
-description: "Accès aux sentiers, courtoisie, respect de la nature : pourquoi adhérer à la MBF, l'association nationale qui défend la pratique du VTT."
-tags:
-  - outdoor
-image: /images/posts/b2ad1-0jz8kn8h4cwgy7ytz.jpg
-image_alt: "La charte de la Mountain Bikers Foundation"
----
+# 5 raisons d'adhérer à la Mountain Bikers Foundation (MBF)
+
+*12 mars 2013*
+
+![La charte de la Mountain Bikers Foundation](../images/posts/b2ad1-0jz8kn8h4cwgy7ytz.jpg)
+
+*Accès aux sentiers, courtoisie, respect de la nature : pourquoi adhérer à la MBF, l'association nationale qui défend la pratique du VTT.*
 
 ## La Mountain Bikers Foundation, c'est quoi ?
 
@@ -24,7 +23,6 @@ La MBF regroupe des représentants de l'industrie, des fédérations, des profes
 - d'**envisager des actions en justice** le jour où la médiation n'aura pas fait ses preuves — même si ce n'est pas l'objectif premier.
 
 Elle est ouverte à toute personne physique ou morale : entreprises, associations, collectifs, professionnels, particuliers…
-
 
 ## 1. Sois éco-citoyen
 

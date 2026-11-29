@@ -1,15 +1,9 @@
----
-layout: post
-title: "#15 - En 2017, je serai grand … et Product Manager !"
-date: 2017-12-29 11:18:27.000000000 +01:00
-type: post
-image: /images/posts/39a5c-1ni7nnqxyi0uxzk_zhrvqnq.png
-image_alt: "Illustration d'un homme de dos devant des écrans de graphiques"
+# #15 - En 2017, je serai grand … et Product Manager !
 
-author: nicolas
-tags:
-  - work
----
+*29 décembre 2017*
+
+![Illustration d'un homme de dos devant des écrans de graphiques](../images/posts/39a5c-1ni7nnqxyi0uxzk_zhrvqnq.png)
+
 <em>Dix ans après mon dernier diplôme, je continue de me former et d’apprendre <strong>tous les</strong> jours. Qu’<strong>il s’agisse</strong> de se perfectionner, mettre à jour une compétence ou en acquérir de nouvelles : le Marketing, le Design et la <strong><em>Tech</em></strong> sont <strong>des domaines qui me passionnent</strong> au point que leur apprentissage est naturel. Je me <em>qualifierais</em> plus <strong>d’</strong>autodidacte que d’un résultat des bancs de l’école.</em>
 
 En 2016, je fermais ma première entreprise. Un commerce local de sport. Pendant longtemps, j’ai cru que le sport serait le fil conducteur de ma carrière. Cycliste professionnel, puis responsable dans un magasin de sport. A 25 ans, je décidais d’être mon propre patron … dans le sport. Un aboutissement à la mesure de mes compétences professionnelles et une suite logique à ma carrière sportive.

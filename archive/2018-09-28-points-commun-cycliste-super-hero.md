@@ -1,15 +1,9 @@
----
-layout: post
-title: "#21 - Quels sont les 8 points communs entre un cycliste et les super-héros ?"
-date: 2018-09-30 07:00:00.000000000 +01:00
-type: post
+# #21 - Quels sont les 8 points communs entre un cycliste et les super-héros ?
 
-author: nicolas
-image: /images/posts/batmanbike-820-810x506.jpg
-image_alt: "Illustration de Batman et Robin sur un tandem"
-tags:
-  - outdoor
----
+*30 septembre 2018*
+
+![Illustration de Batman et Robin sur un tandem](../images/posts/batmanbike-820-810x506.jpg)
+
 <em>Il en faut du courage pour faire du vélo. Pourtant vous êtes des milliers à en faire tous les jours. A qui ressemble le plus le cycliste en 2018?
 </em>
 
@@ -52,4 +46,4 @@ Rasé, épilé de la tête aux pieds, comment savoir si le cycliste à 20, 30 ou
 
 Si le cycliste ne carbure pas à la pizza comme les tortues Ninja, que serait-il sans une équipe ? Sprinter, rouleur, grimpeur, etc… le cyclisme est un sport individuel qui se court en équipe.
  
-> Et vous quel super-héro êtes-vous?  
+> Et vous quel super-héro êtes-vous?

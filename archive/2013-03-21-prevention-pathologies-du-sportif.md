@@ -1,9 +1,8 @@
----
-title: "Entretenir son corps n'est pas sans risque : les pathologies du sportif"
-description: Fractures de fatigue, hernies, surentraînement… mais aussi les vrais bienfaits du sport. Le point sur le sport et la santé.
-tags:
-  - nutrition
----
+# Entretenir son corps n'est pas sans risque : les pathologies du sportif
+
+*21 mars 2013*
+
+*Fractures de fatigue, hernies, surentraînement… mais aussi les vrais bienfaits du sport. Le point sur le sport et la santé.*
 
 ## Les pathologies du sportif, regroupées par thèmes
 

@@ -1,10 +1,8 @@
----
-title: Gravel, raids et randonnées pour finir l’été
-description: Du gravel, des raids et des randonnées locales pour rouler en Bretagne entre fin juillet et mi-août.
-permalink: /la-sortie/2026-07/
-tags:
-  - outdoor
----
+# Gravel, raids et randonnées pour finir l’été
+
+*24 juillet 2026*
+
+*Du gravel, des raids et des randonnées locales pour rouler en Bretagne entre fin juillet et mi-août.*
 
 > Cette édition a été envoyée initialement comme agenda mensuel de vtt.bzh. Elle est conservée ici dans les archives de La Sortie ; les événements et informations correspondent à juillet 2026.
 

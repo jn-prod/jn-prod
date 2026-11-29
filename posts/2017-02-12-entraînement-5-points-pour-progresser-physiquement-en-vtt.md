@@ -1,15 +1,10 @@
----
-title: "Quel entrainement pour progresser en VTT ?"
-description: "Pour progresser en VTT, il faut un juste équilibre entre l'entrainement technique et le physique. Voici comment améliorer ces capacités."
-tags:
-  - outdoor
-permalink: "/entrainement-vtt.html"
-image: /images/posts/e0b76bf4d60afc3bf83e25f6bf3cefb4.png
-image_alt: "Smartphone qui affiche une application de suivi d'activité : histogramme des pas par mois et compteur à 55 000 pas."
-events_callout:
-  title: "Trouver des sorties VTT"
-  text: "Pour mettre en pratique ces séances, la page Événements reprend les randos qu'on m'envoie : dates, lieux et liens."
----
+# Quel entrainement pour progresser en VTT ?
+
+*12 février 2017*
+
+![Smartphone qui affiche une application de suivi d'activité : histogramme des pas par mois et compteur à 55 000 pas.](../images/posts/e0b76bf4d60afc3bf83e25f6bf3cefb4.png)
+
+*Pour progresser en VTT, il faut un juste équilibre entre l'entrainement technique et le physique. Voici comment améliorer ces capacités.*
 
 Le VTT est une discipline complète. Puissance, endurance, équilibre et explosivité sont des compétences à travailler à l'entrainement. En alternant avec des périodes de récupération, tu observeras une progression constante.
 
@@ -139,4 +134,3 @@ Il faut savoir que le repos est bien souvent le meilleur des remèdes aux blessu
 De nombreux clubs de VTT comptent des encadrants diplômés. D'après tes capacités physiques et tes objectifs, ils sauront personnaliser ton entraînement.
 
 Le VTT est à consommer avec modération et sans excès. Pour progresser de manière constante avec le sourire, il faut savoir ménager sa monture pour aller plus loin !
-

@@ -1,10 +1,3 @@
----
-layout: page
-title: IndieWeb
-description: "Ce que l’IndieWeb change pour ce site, et un accès rapide aux pages qui en suivent les conventions."
-permalink: /indieweb/
----
-
 # IndieWeb
 
 L’[IndieWeb](https://indieweb.org/IndieWeb) est une communauté de sites web indépendants et personnels. Elle part d’une idée simple : son propre site, sous son propre nom de domaine, reste le point d’ancrage de ce qu’on publie.

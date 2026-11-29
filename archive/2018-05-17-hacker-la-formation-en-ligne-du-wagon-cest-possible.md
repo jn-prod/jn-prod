@@ -1,15 +1,9 @@
----
-layout: post
-title: "#17 - Hacker la formation en ligne du Wagon c’est possible"
-date: 2018-05-17 10:34:31.000000000 +02:00
-type: post
-image: /images/posts/c5003-1kssthhideej19hixqnerug.png
-image_alt: "Capture d'écran de la page d'accueil d'une formation en ligne, bandeau bleu"
+# #17 - Hacker la formation en ligne du Wagon c’est possible
 
-author: nicolas
-tags:
-  - work
----
+*17 mai 2018*
+
+![Capture d'écran de la page d'accueil d'une formation en ligne, bandeau bleu](../images/posts/c5003-1kssthhideej19hixqnerug.png)
+
 <em>Voulant toujours aller plus loin dans mes growth-hack la programmation devenait incontournable. Attiré par la track en ligne growth-hack de Le Wagon, je n’ai jamais terminé l’achat de ma formation, pourtant c’est comme si je l’avais suivi.</em>
 
 Il y a un an, alors que ma frustration de ne pas savoir coder était à son maximum, j’ai découvert <a href="https://medium.com/u/2fc79969c8eb" target="_blank" rel="nofollow">Le Wagon</a>. Passionné par la growth, les hacks, les startups, beaucoup de ressources m’ont incité à me lancer dans l’apprentissage du développement web en javascript. Le Wagon, alors étoile montante de la formation de développeurs en herbe, m’inspire en répondant à l’acquisition de ce skill.

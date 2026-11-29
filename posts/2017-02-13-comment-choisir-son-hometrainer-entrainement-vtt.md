@@ -1,11 +1,10 @@
----
-title: "Comment choisir son home-trainer VTT ?"
-description: "Avant de pouvoir s'entrainement en VTT sur un home-trainer, faut-il encore choisir le modèle le plus adapté."
-tags:
-  - outdoor
-image: /images/posts/dec76-0cscharjawldysi56.jpg
-image_alt: "Home trainer au chaud vs VTT dans la boue?"
----
+# Comment choisir son home-trainer VTT ?
+
+*13 février 2017*
+
+![Home trainer au chaud vs VTT dans la boue?](../images/posts/dec76-0cscharjawldysi56.jpg)
+
+*Avant de pouvoir s'entrainement en VTT sur un home-trainer, faut-il encore choisir le modèle le plus adapté.*
 
 Au programme :
 

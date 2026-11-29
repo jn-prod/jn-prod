@@ -1,10 +1,9 @@
----
-title: "La Liffréenne"
-event_date: 2027-06-13
-discipline: "VTT"
-lieu: "Liffré (35)"
-zone: "Ille-et-Vilaine"
-club: "Club Cycliste Liffré"
-tarif: "7 €"
-horaire: "7h30"
----
+# La Liffréenne
+
+- Date : 13 juin 2027
+- Discipline : VTT
+- Lieu : Liffré (35)
+- Zone : Ille-et-Vilaine
+- Club : Club Cycliste Liffré
+- Tarif : 7 €
+- Horaire : 7h30

@@ -69,12 +69,12 @@ Cela soulève une question importante : combien de personnes pourraient être di
 
 ## Et maintenant ?
 
-Il y a quelques semaine, j’ai créer un petit [quizz qui permet de tester ses connaissances sur la présence de gluten dans les aliments](../apps/gluten-not-gluten/). Prêt à relever le défi ?
+Il y a quelques semaine, j’ai créer un petit [quizz qui permet de tester ses connaissances sur la présence de gluten dans les aliments](https://jn-prod.github.io/gluten/). Prêt à relever le défi ?
 
 ## Pour aller plus loin
 
 - Vivre sans gluten au quotidien — mes repères concrets, par expérience
-- [Gluten ou pas gluten ?](/apps/gluten-not-gluten/) — le quiz pour s'entraîner à repérer le gluten
+- [Gluten ou pas gluten ?](https://jn-prod.github.io/gluten/) — le quiz pour s'entraîner à repérer le gluten
 
 ## Sources
 

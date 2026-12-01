@@ -10,7 +10,6 @@ Lead Frontend chez [MGDIS](https://github.com/MGDIS). Je construis un design sys
 
 ## Build
 
-- [Quiz Gluten ?](apps/gluten-not-gluten/index.html)
 - [feezify](https://github.com/jn-prod/feezify)
 - [vtt.bzh](https://github.com/jn-prod/www-vtt-bzh)
 

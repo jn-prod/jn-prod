@@ -46,7 +46,7 @@ Puis j’ai voulu redécouvrir les sentiers autrement. C’est là que j’ai d�
 
 ## Sans gluten
 
-La maladie cœliaque est entrée dans notre vie familiale et a changé des gestes ordinaires : faire les courses, cuisiner ou choisir un restaurant. Le [quiz « Gluten ou pas gluten ? »](apps/gluten-not-gluten/) est né pour rendre cette vigilance visible et plus facile à partager.
+La maladie cœliaque est entrée dans notre vie familiale et a changé des gestes ordinaires : faire les courses, cuisiner ou choisir un restaurant. Le [quiz « Gluten ou pas gluten ? »](https://jn-prod.github.io/gluten/) rend cette vigilance visible et plus facile à partager.
 
 ## Palmarès cycliste {#palmares}
 

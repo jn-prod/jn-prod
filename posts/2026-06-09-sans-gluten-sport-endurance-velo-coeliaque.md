@@ -32,4 +32,4 @@ Je ne suis ni médecin ni diététicien. Ce que je partage ici, c'est du **vécu
 
 ---
 
-Envie de tester vos réflexes ? J'ai construit un petit outil : **[Gluten ou pas gluten ?](/apps/gluten-not-gluten/)** — un quiz pour apprendre à repérer le gluten, aliment par aliment. Et si le sport vous parle, mon parcours sportif est par ici.
+Envie de tester vos réflexes ? J'ai construit un petit outil : **[Gluten ou pas gluten ?](https://jn-prod.github.io/gluten/)** — un quiz pour apprendre à repérer le gluten, aliment par aliment. Et si le sport vous parle, mon parcours sportif est par ici.

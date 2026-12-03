@@ -2,7 +2,7 @@
 
 *17 janvier 2017*
 
-![Vététiste en tenue verte et casque intégral qui dérape dans un virage de gravier, en soulevant un nuage de poussière.](../images/posts/jervol.jpg)
+![Vététiste en tenue verte et casque intégral qui dérape dans un virage de gravier, en soulevant un nuage de poussière.](./images/posts/jervol.jpg)
 
 *Une randonnée VTT ou de l'enduro, ça demande de la préparation et de l'équipement. Voici la liste des affaires indispensables à avoir dans ton sac à dos.*
 
@@ -50,7 +50,7 @@ Comme beaucoup d’outils, ces objets sont très utiles si tu sais les utiliser.
 
 ## 1/ Chambre à air de rechange (×2) {#chambre-air}
 
-![En rando VTT, il faut prévoir 2 chambres à air](../images/posts/e0cfd-0ir9frbgszc5bnao2.jpg)
+![En rando VTT, il faut prévoir 2 chambres à air](./images/posts/e0cfd-0ir9frbgszc5bnao2.jpg)
 
 En rando VTT, il faut prévoir 2 chambres à air
 
@@ -62,7 +62,7 @@ Quand je roule avec un groupe, je ne prends que la taille et le modèle de chamb
 
 ## 2/ Kit de rustines {#rustines}
 
-![La rustine, l'indispensable de ton sac VTT](../images/posts/34d26-0bqsphfozyyeawghj.jpg)
+![La rustine, l'indispensable de ton sac VTT](./images/posts/34d26-0bqsphfozyyeawghj.jpg)
 
 La rustine, l’indispensable de ton sac VTT
 
@@ -70,7 +70,7 @@ Les kits de rustines prennent très peu de place dans ton sac à dos et sont une
 
 ## 3/ Pompe à main {#pompes}
 
-![la pompe à main est le must-have de ton sac à dos](../images/posts/bb4ea-0ucoznme43gawniof.jpg)
+![la pompe à main est le must-have de ton sac à dos](./images/posts/bb4ea-0ucoznme43gawniof.jpg)
 
 La pompe à main est le must-have de ton sac à dos
 
@@ -78,7 +78,7 @@ Les deux premiers éléments sont assez inutiles sans une pompe. Une pompe ou un
 
 ## 4/ Multi-outil {#outils}
 
-![Un multi-outil dans ton sac peut s'avérer très utile](../images/posts/17f3a-01qsbayq4zflp7vy4.jpg)
+![Un multi-outil dans ton sac peut s'avérer très utile](./images/posts/17f3a-01qsbayq4zflp7vy4.jpg)
 
 Un multi-outil dans ton sac peut s’avérer très utile !
 
@@ -86,7 +86,7 @@ Ne quitte jamais la maison sans un bon multi-outil. J’opte toujours pour un mu
 
 ## 5/ Démonte-pneus (×2) {#demontes-pneus}
 
-![Démonte-pneus](../images/posts/79155-0608tljcxxisbnxgf.jpg)
+![Démonte-pneus](./images/posts/79155-0608tljcxxisbnxgf.jpg)
 
 Démonte-pneus
 
@@ -94,7 +94,7 @@ Alors que de nombreux multi-outils ont un démonte-pneu intégré, ils ne sont g
 
 ## 6/ Pompe à fourche {#pompe-suspension}
 
-![Pompe pour fourche et amortisseur](../images/posts/62331-0c-gwj37uxs1pz1mk.jpg)
+![Pompe pour fourche et amortisseur](./images/posts/62331-0c-gwj37uxs1pz1mk.jpg)
 
 Pompe pour fourche et amortisseur
 
@@ -102,7 +102,7 @@ Les amortisseurs à air modernes sont assez fiables, mais c’est toujours une b
 
 ## 7/ Lubrifiant pour chaîne {#lubrifiant}
 
-![Lubrifiant pour chaîne](../images/posts/b521b-0ua9ib02ekkzhvudc.jpg)
+![Lubrifiant pour chaîne](./images/posts/b521b-0ua9ib02ekkzhvudc.jpg)
 
 Lubrifiant pour chaîne
 
@@ -110,7 +110,7 @@ Si tu risques de traverser plusieurs cours d’eau, de rouler sur une piste pous
 
 ## 8/ Baume à lèvres {#baume}
 
-![Baume à lèvres](../images/posts/3b448-0hsdmuyt563rtfigx.jpg)
+![Baume à lèvres](./images/posts/3b448-0hsdmuyt563rtfigx.jpg)
 
 Baume à lèvres
 
@@ -118,7 +118,7 @@ Garder un bâton de baume à lèvres (de préférence avec un indice SPF) dans t
 
 ## 9/ Crème solaire {#creme}
 
-![Crème solaire pour vélo](../images/posts/0b7a1-0jl4edju-tjqtnrvu.jpg)
+![Crème solaire pour vélo](./images/posts/0b7a1-0jl4edju-tjqtnrvu.jpg)
 
 Crème solaire pour vélo
 
@@ -126,7 +126,7 @@ L’été, nous profitons de longues sorties au soleil, ce qui signifie aussi un
 
 ## 10/ Téléphone {#telephone}
 
-![Téléphone pour les appels d'urgence](../images/posts/d077f-0qpdd9fpc2izihuv3.png)
+![Téléphone pour les appels d'urgence](./images/posts/d077f-0qpdd9fpc2izihuv3.png)
 
 Téléphone pour les appels d’urgence
 
@@ -134,7 +134,7 @@ Le téléphone, et notamment le smartphone, peut faire un certain nombre de chos
 
 ## 11/ Veste de pluie ultra-light {#veste}
 
-![Veste de pluie compactable](../images/posts/3c59c-0sq_d3_nehlfyyzam.jpg)
+![Veste de pluie compactable](./images/posts/3c59c-0sq_d3_nehlfyyzam.jpg)
 
 Veste de pluie compactable
 
@@ -142,7 +142,7 @@ Le temps est imprévisible. Une veste compactable et imperméable te gardera au 
 
 ## 12/ Kit de premiers secours {#kit-secours}
 
-![Kit de premiers secours](../images/posts/5147c-0s1jf-pjj5a7cbtno.jpg)
+![Kit de premiers secours](./images/posts/5147c-0s1jf-pjj5a7cbtno.jpg)
 
 Kit de premiers secours
 
@@ -150,7 +150,7 @@ Une petite trousse de premiers soins dans un emballage étanche est indispensabl
 
 ## 13/ Patte de dérailleur {#patte-derailleur}
 
-![Patte de dérailleur](../images/posts/5c569-0el_cgjfusuobaj_y.jpg)
+![Patte de dérailleur](./images/posts/5c569-0el_cgjfusuobaj_y.jpg)
 
 Patte de dérailleur du modèle de ton VTT
 
@@ -158,7 +158,7 @@ Une patte de dérailleur tordue ou cassée peut signifier la fin de ta sortie (o
 
 ## 14/ Maillons de chaîne supplémentaires avec maillon rapide {#maillon}
 
-![Maillons de chaîne supplémentaires](../images/posts/9e95d-0oovezoydbs6u4mzm.jpg)
+![Maillons de chaîne supplémentaires](./images/posts/9e95d-0oovezoydbs6u4mzm.jpg)
 
 Maillons de chaîne supplémentaires
 
@@ -166,7 +166,7 @@ Garder quelques maillons de chaîne, avec un maillon rapide, dans ton sac te per
 
 ## 15/ Vis de plateaux {#vis}
 
-![Vis de plateau VTT](../images/posts/aa63b-0-dz2zmeaehykkzsm.jpg)
+![Vis de plateau VTT](./images/posts/aa63b-0-dz2zmeaehykkzsm.jpg)
 
 Vis de plateau pour ton VTT
 
@@ -174,7 +174,7 @@ Les vis de plateau peuvent se cisailler ou se desserrer. En garder une de rechan
 
 ## 16/ Cales de rechange et plaque de fixation {#cales}
 
-![Cales VTT de rechange](../images/posts/22aa7-0oj_ow2lxqsjheo_2.jpg)
+![Cales VTT de rechange](./images/posts/22aa7-0oj_ow2lxqsjheo_2.jpg)
 
 Cales VTT de rechange
 
@@ -182,7 +182,7 @@ Cales VTT de rechange
 
 ## 17/ Rilsan {#rislans}
 
-![Rilsan](../images/posts/e5287-0vp_b-sckiipxbmmv.jpg)
+![Rilsan](./images/posts/e5287-0vp_b-sckiipxbmmv.jpg)
 
 Rilsan
 
@@ -190,7 +190,7 @@ Les Rilsan sont utiles dans beaucoup de situations : attacher un câble qui pend
 
 ## 18/ Rayon et tête de rayon {#rayon}
 
-![Rayon et tête de rayon](../images/posts/96583-0vao4nay7hcr4dqbl.jpg)
+![Rayon et tête de rayon](./images/posts/96583-0vao4nay7hcr4dqbl.jpg)
 
 Rayon et tête de rayon
 
@@ -198,7 +198,7 @@ Garde dans ton sac un rayon de rechange et sa tête de rayon, au cas où.
 
 ## 19/ Argent {#argent}
 
-![Un peu d'espèces](../images/posts/708e8-0vdqvwydjnojlpq-c.jpeg)
+![Un peu d'espèces](./images/posts/708e8-0vdqvwydjnojlpq-c.jpeg)
 
 Un peu d’espèces
 
@@ -206,7 +206,7 @@ Quelques euros au fond du sac servent à s’offrir une bière ou un apéro, et 
 
 ## 20/ Un éclairage compact {#eclairage}
 
-![Éclairage vélo et frontale](../images/posts/95e13-0xbjrtd4aj4kg64ad.jpg)
+![Éclairage vélo et frontale](./images/posts/95e13-0xbjrtd4aj4kg64ad.jpg)
 
 Éclairage vélo et frontale
 

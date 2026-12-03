@@ -2,7 +2,7 @@
 
 *30 octobre 2017*
 
-![Tasse de café devant un ordinateur portable affichant du code](../images/posts/d5fc1-15p2d6fclh0dt9hc4wri4hw.jpeg)
+![Tasse de café devant un ordinateur portable affichant du code](./images/posts/d5fc1-15p2d6fclh0dt9hc4wri4hw.jpeg)
 
 <em>Si je m’amuse du développement front-end d’un site internet, mixant : HTML, CSS et JavaScript, me lancer dans le développement back-end fait naître chez moi d’avantage de questions, de l’apprentissage de langages à la gestion de bases données en passant par l’utilisation de framework.</em>
 <hr />
@@ -23,7 +23,7 @@ J’ai fait le choix de rester sur un langage que je connaissais : le JavaScrip
 <hr />
 
 ## NodeJS: npm install
-<figure class="wp-caption"><img src="../images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg" alt="Node JS" />
+<figure class="wp-caption"><img src="./images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg" alt="Node JS" />
 <figcaption class="wp-caption-text">Node JS</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Les packages disponibles sous NodeJS ont été d’une grande utilité et leur d
 <hr />
 
 ## MongoDB la base de donnée NoSQL
-<figure class="wp-caption"><img src="../images/posts/16e54-1ta4qkthto-rmupnr08mbg.jpeg" alt="MongoDB" />
+<figure class="wp-caption"><img src="./images/posts/16e54-1ta4qkthto-rmupnr08mbg.jpeg" alt="MongoDB" />
 <figcaption class="wp-caption-text">MongoDB</figcaption>
 </figure>
 

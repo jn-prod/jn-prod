@@ -2,7 +2,7 @@
 
 *25 septembre 2014*
 
-![XTR Di2 - Synchro Shift](../images/posts/e210f-0cl6rllkmratuqcb6.jpg)
+![XTR Di2 - Synchro Shift](./images/posts/e210f-0cl6rllkmratuqcb6.jpg)
 
 *Shimano fait passer son groupe XTR à la transmission électronique Di2 : Synchro Shift, écran de contrôle, connectivité GPS, poids et prix. Présentation.*
 
@@ -16,19 +16,19 @@ La fonction **Synchro Shift** permet de ne contrôler les dérailleurs avant et 
 
 L'**écran de contrôle** affiche l'état de la batterie, la vitesse engagée et le mode sélectionné.
 
-![Contrôle de l'amortisseur Fox Float iCD](../images/posts/805f7-0s-1_oy-wc-zbbktf.jpg)
+![Contrôle de l'amortisseur Fox Float iCD](./images/posts/805f7-0s-1_oy-wc-zbbktf.jpg)
 
 ## Une plus large connectivité
 
 Les **GPS haut de gamme** (Edge 1000, Mio Cyclo 505 HC), après l'installation d'un boîtier de communication D-Fly, affichent les informations de la console. La nouvelle suspension **Fox iCD** est elle aussi pilotable depuis l'écran du Di2.
 
-![Batterie XTR Di2 - montage externe](../images/posts/f623e-07jghefmcnkwck46x.jpg)
+![Batterie XTR Di2 - montage externe](./images/posts/f623e-07jghefmcnkwck46x.jpg)
 
 ## Batterie : montage interne ou externe
 
 La batterie dispose de son **témoin de charge** sur la console. Shimano annonce **220 h d'autonomie**, soit environ 1 000 km, pour 1h30 de charge et 500 cycles garantis. Elle se loge dans le tube de selle ou en montage externe.
 
-![Groupe Shimano XTR Di2 M9050](../images/posts/d196c-0trloaqmfsr1fckj4.jpg)
+![Groupe Shimano XTR Di2 M9050](./images/posts/d196c-0trloaqmfsr1fckj4.jpg)
 
 ## Les poids (XTR Di2 M9050)
 

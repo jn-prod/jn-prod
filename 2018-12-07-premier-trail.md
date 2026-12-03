@@ -2,7 +2,7 @@
 
 *7 décembre 2018*
 
-![Coureur de trail enjambant un tronc en forêt](../images/posts/homme_trail_foret.jpg)
+![Coureur de trail enjambant un tronc en forêt](./images/posts/homme_trail_foret.jpg)
 
 *Récit de ma première course de trail : préparation, stratégie de course et retour sur un 13km dans les bois bretons, côté émotions et performances.*
 

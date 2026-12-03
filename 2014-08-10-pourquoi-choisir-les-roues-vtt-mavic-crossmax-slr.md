@@ -2,7 +2,7 @@
 
 *10 août 2014*
 
-![Paire de roues VTT Mavic Crossmax SLR, jantes noires et argent, sur fond blanc.](../images/posts/9c05d-05lwfpqvtdkfbts1o.jpg)
+![Paire de roues VTT Mavic Crossmax SLR, jantes noires et argent, sur fond blanc.](./images/posts/9c05d-05lwfpqvtdkfbts1o.jpg)
 
 *Depuis que je roule en VTT avec mes nouvelles roues Mavic Crossmax, je ne veux plus en changer.*
 
@@ -44,7 +44,7 @@ Avec une double étanchéité et jeu interne, un système de micro-ajustement ce
 
 Pas besoin d’acheter de nouveaux disques pour tes nouvelles roues, pense à bien choisir la référence adaptée à tes disques en centerlock ou fixation 6 trous de quoi alléger le budget en plus VTT.
 
-![roues Mavic - Crossmax SLR 27,5 et 29](../images/posts/3a462-02vut69yj9so5bft.jpg)
+![roues Mavic - Crossmax SLR 27,5 et 29](./images/posts/3a462-02vut69yj9so5bft.jpg)
 
 *Kit centerlock pour les roues Mavic Crossmax SLR 27,5 et 29*
 
@@ -70,11 +70,11 @@ Pour 76€ de plus, offre-toi l’assistance Mavic avec l’extension de garanti
 
 Le règlement du montant du programme MP3 s’effectue uniquement sur le site internet à l’issue de l’enregistrement.
 
-![roues Mavic - Crossmax SLR 27,5 et 29](../images/posts/51377-0z7xebg9vspdxjeus.jpg)
+![roues Mavic - Crossmax SLR 27,5 et 29](./images/posts/51377-0z7xebg9vspdxjeus.jpg)
 
 *roues Mavic — Crossmax SLR 27,5 et 29*
 
-![roues Mavic - Crossmax SLR 27,5 et 29](../images/posts/63a64-0eomemo8zjuvqnhxk.jpg)
+![roues Mavic - Crossmax SLR 27,5 et 29](./images/posts/63a64-0eomemo8zjuvqnhxk.jpg)
 
 *roues Mavic — Crossmax SLR 27,5 et 29*
 

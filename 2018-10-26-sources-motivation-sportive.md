@@ -2,7 +2,7 @@
 
 *26 octobre 2018*
 
-![Silhouettes d'arbres sous un ciel de coucher de soleil rose](../images/posts/sources-motivation.jpg)
+![Silhouettes d'arbres sous un ciel de coucher de soleil rose](./images/posts/sources-motivation.jpg)
 
 <em>Ce n'est pas toujours simple de trouver la motivation. Dans cet article, je vais partager avec vous ce qui me motive le plus pour me bouger, mais aussi ce qui me peut transformer une sortie de running en sortie de vélo, une balade en bord en mer en session de surf... Tu en veux plus que cinq ? Suis-moi sur facebook ou <a href="https://www.instagram.com/bynicolasjd/" rel="nofollow" target="_blank">instagram</a>, je vais partager plus régulièrement ces moments !</em>
 

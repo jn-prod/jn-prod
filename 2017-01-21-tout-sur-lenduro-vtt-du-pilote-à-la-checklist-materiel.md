@@ -2,7 +2,7 @@
 
 *21 janvier 2017*
 
-![Pilote d'enduro en maillot jaune et casque intégral qui enroule un virage poussiéreux, rubalise de course en arrière-plan.](../images/posts/p5pb12718966.jpg)
+![Pilote d'enduro en maillot jaune et casque intégral qui enroule un virage poussiéreux, rubalise de course en arrière-plan.](./images/posts/p5pb12718966.jpg)
 
 *Tout savoir sur la discipline la plus complête du VTT: l'enduro. Sa définition, son équipement et quelques conseils.*
 
@@ -18,7 +18,7 @@
 
 ## 1/ Qu’est que le VTT enduro ? {#preambule}
 
-![jerome clementz l'un des meilleurs pilotes Enduro de sa génération](../images/posts/de923-0ox0m4w6j-q1hpkxf.jpg)
+![jerome clementz l'un des meilleurs pilotes Enduro de sa génération](./images/posts/de923-0ox0m4w6j-q1hpkxf.jpg)
 
 jerome clementz l’un des meilleurs pilotes Enduro de sa génération
 
@@ -44,7 +44,7 @@ Le VTT enduro à ces points communs avec:
 
 L’enduro VTT n’est pas la recherche d’endurance à outrance, la recherche de la distance à un public qui se partage des Raids VTT et des épreuves XC Marathon qui se déroulent sur plus de 80kms à 120kms en moyenne.
 
-![départ enduro Mondraker serie](../images/posts/7cfbe-02oodqud9goosydgh.jpg)
+![départ enduro Mondraker serie](./images/posts/7cfbe-02oodqud9goosydgh.jpg)
 
 départ enduro Mondraker serie
 
@@ -78,37 +78,37 @@ Bon en recommence en fait le VTT d’Enduro idéal, c’est un mixe de tout ça,
 
 ROCKY MOUNTAIN — Altitude 790 MSL
 
-![ROCKY MOUNTAIN - Altitude 790 MSL](../images/posts/99f11-0ld6lpmg4f8ssdgry.jpg)
+![ROCKY MOUNTAIN - Altitude 790 MSL](./images/posts/99f11-0ld6lpmg4f8ssdgry.jpg)
 
 *ROCKY MOUNTAIN — Altitude 790 MSL*
 
 Santa Cruz — Bronson
 
-![Santa Cruz - Bronson](../images/posts/8bd9c-03stysmi7roqgusmy.jpg)
+![Santa Cruz - Bronson](./images/posts/8bd9c-03stysmi7roqgusmy.jpg)
 
 *Santa Cruz — Bronson*
 
 GT — Force
 
-![GT - Force](../images/posts/abeff-0rpvf5myfinn3x2y3.jpg)
+![GT - Force](./images/posts/abeff-0rpvf5myfinn3x2y3.jpg)
 
 *GT Force*
 
 LAPIERRE — Zesty
 
-![Lapierre - Zesty 650B](../images/posts/e4db0-0w-ax1ybapqa3r8-e.jpg)
+![Lapierre - Zesty 650B](./images/posts/e4db0-0w-ax1ybapqa3r8-e.jpg)
 
 *Lapierre — Zesty 650B*
 
 COMMENCAL — Meta AM
 
-![Commencal - Meta AM 650B](../images/posts/acf30-0_3e-mfzpfaer0cka.jpg)
+![Commencal - Meta AM 650B](./images/posts/acf30-0_3e-mfzpfaer0cka.jpg)
 
 *Commencal — Meta AM 650B*
 
 CANYON — Strive
 
-![canyon - stryve](../images/posts/0a3c7-0fdsmrbuwp54gpwwd.jpg)
+![canyon - stryve](./images/posts/0a3c7-0fdsmrbuwp54gpwwd.jpg)
 
 *canyon — stryve*
 
@@ -120,7 +120,7 @@ L’équipement de base du pilote pour pratiquer l’enduro est un casque avec m
 
 ## 6/ ENDURO VTT: la checklist d’avant sortie {#checklist}
 
-![VTT Enduro: se préparer à une épreuve](../images/posts/7dc32-0wxgebvuxq5bcl684.jpg)
+![VTT Enduro: se préparer à une épreuve](./images/posts/7dc32-0wxgebvuxq5bcl684.jpg)
 
 - casque intégrale ou avc mantionière amovible
 - protections: dorsale, genouillères, coudières

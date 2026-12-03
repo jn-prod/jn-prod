@@ -2,7 +2,7 @@
 
 *21 septembre 2018*
 
-![Deux coureurs de cyclo-cross dans une côte en herbe, en noir et blanc](../images/posts/unspecified-4.jpg)
+![Deux coureurs de cyclo-cross dans une côte en herbe, en noir et blanc](./images/posts/unspecified-4.jpg)
 
 <em>aujourd'hui je vais vous parler de souvenirs de jeunesse ! Cette semaine, je suis tombé sur <a href="https://www.rapha.cc/fr/fr/stories/get-across-it" rel="nofollow" target="_blank">cet article</a> qui m'a rappelé quelques souvenirs. Par nostalgie, je me suis prêté au jeu de reprendre quelques une des questions posées aux athlètes et d'y répondre.</em>
 

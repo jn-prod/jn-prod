@@ -2,7 +2,7 @@
 
 *29 janvier 2017*
 
-![Gros plan sur le pédalier d'un VTT de descente Santa Cruz, avec son amortisseur à ressort orange et une pédale plate au premier plan.](../images/posts/ccs-62657-0-58346000-1479391864.jpg)
+![Gros plan sur le pédalier d'un VTT de descente Santa Cruz, avec son amortisseur à ressort orange et une pédale plate au premier plan.](./images/posts/ccs-62657-0-58346000-1479391864.jpg)
 
 *Le guide ultime pour faire son choix entre les pédales plates et les pédales automatiques en VTT.*
 
@@ -25,7 +25,7 @@ Comment choisir entre les pédales plates et les pédales automatiques ? Cette q
 
 ## 2/ Avantages et inconvénients de la pédale plate traditionnelle {#pedales-plates}
 
-![Pédales SHIMANO SAINT PD-MX80](../images/posts/1e33e-0me9njiu_fhg0h5fc.jpg)
+![Pédales SHIMANO SAINT PD-MX80](./images/posts/1e33e-0me9njiu_fhg0h5fc.jpg)
 
 *Pédales plates Shimano Saint PD-MX80*
 
@@ -55,7 +55,7 @@ Les pédales plates restent avant tout des pédales idéales pour débuter et se
 
 ## 3/ Avantages et inconvénients de la pédale automatique {#pedales-automatiques}
 
-![Pédale automatique VTT : Crankbrothers - Egg Beater](../images/posts/7c850-0mtwevjri_e7fkdab.jpg)
+![Pédale automatique VTT : Crankbrothers - Egg Beater](./images/posts/7c850-0mtwevjri_e7fkdab.jpg)
 
 *Pédale automatique VTT Crankbrothers Egg Beater*
 
@@ -119,18 +119,18 @@ Pour la descente, chacun a sa réponse en fonction de son pilotage ; il faut gar
 
 ## 6/ Notre sélection de pédales VTT {#best-of}
 
-![Paire de pédales Shimano SPD-M520 argent](../images/posts/af16b-0y_u7-3bbkdtbx_aa.jpg)
+![Paire de pédales Shimano SPD-M520 argent](./images/posts/af16b-0y_u7-3bbkdtbx_aa.jpg)
 
 *Paire de pédales Shimano SPD-M520 argent (économique)*
 
-![Paire de pédales Crankbrothers Candy 3](../images/posts/9724d-0qj-pgpuwr39vwzbm.jpg)
+![Paire de pédales Crankbrothers Candy 3](./images/posts/9724d-0qj-pgpuwr39vwzbm.jpg)
 
 *Paire de pédales Crankbrothers Candy 3 (XC et enduro)*
 
-![Paire de pédales Crankbrothers Mallet 2](../images/posts/0120e-0pdui5pnl2zcxsxum.jpg)
+![Paire de pédales Crankbrothers Mallet 2](./images/posts/0120e-0pdui5pnl2zcxsxum.jpg)
 
 *Paire de pédales Crankbrothers Mallet 2 (enduro et DH)*
 
-![Pédales SHIMANO SAINT PD-MX80](../images/posts/c9250-0hirkgovxa7gjzone.jpg)
+![Pédales SHIMANO SAINT PD-MX80](./images/posts/c9250-0hirkgovxa7gjzone.jpg)
 
 *Pédales Shimano Saint PD-MX80 (enduro et DH)*

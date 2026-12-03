@@ -2,7 +2,7 @@
 
 *3 février 2017*
 
-![L'Homme de Vitruve de Léonard de Vinci : un homme bras et jambes écartés, inscrit dans un cercle et un carré.](../images/posts/90cc1-0wscg_9_yafgnydvo.jpg)
+![L'Homme de Vitruve de Léonard de Vinci : un homme bras et jambes écartés, inscrit dans un cercle et un carré.](./images/posts/90cc1-0wscg_9_yafgnydvo.jpg)
 
 *La question que tout le monde se pose: quel est la taille idéale de mon VTT ? Quel est ma position idéal?*
 
@@ -38,7 +38,7 @@ Ici, on va voir comment choisir la taille de ton VTT toi-même. Une fois avoir d
 
 ### Etape 1: mesure de l’entrejambe
 
-![mesurer l'entrejambe](../images/posts/be51c-0hfcgbqmgeoo9jz4_.jpg)
+![mesurer l'entrejambe](./images/posts/be51c-0hfcgbqmgeoo9jz4_.jpg)
 
 *mesurer l’entrejambe*
 
@@ -142,7 +142,7 @@ Tige de selle télescopique: lire l’article sur les tiges de [selle télescopi
 
 ## 4/ Conclusion sur le choix de la taille de ton VTT et de ta position : {#conclusion}
 
-![Régler la position de ton VTT](../images/posts/c3412-0q9h0y5sobcadmm5g.jpg)
+![Régler la position de ton VTT](./images/posts/c3412-0q9h0y5sobcadmm5g.jpg)
 
 *Régler la position de ton VTT*
 
@@ -158,14 +158,14 @@ Il faudra retenir qu’un mauvais vélo bien ajusté est préférable à un bon 
 
 ## 5/ Ma sélection pour améliorer ta position en VTT : {#best-of}
 
-![TIGE DE SELLE TÉLESCOPIQUE ROCKSHOX REVERB](../images/posts/e5da7-0xj0yqcv6lzqqklhv.jpg)
+![TIGE DE SELLE TÉLESCOPIQUE ROCKSHOX REVERB](./images/posts/e5da7-0xj0yqcv6lzqqklhv.jpg)
 
 *TIGE DE SELLE TÉLESCOPIQUE ROCKSHOX REVERB*
 
-![SELLE FIZIK VTT](../images/posts/987f5-0l7go23ijzjg1tfbl.jpg)
+![SELLE FIZIK VTT](./images/posts/987f5-0l7go23ijzjg1tfbl.jpg)
 
 *SELLE FIZIK VTT*
 
-![CINTRE RACE FACE](../images/posts/3675d-02lcpym5czygodzpr.jpg)
+![CINTRE RACE FACE](./images/posts/3675d-02lcpym5czygodzpr.jpg)
 
 *CINTRE RACE FAC*

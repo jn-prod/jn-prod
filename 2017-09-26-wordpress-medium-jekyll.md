@@ -2,7 +2,7 @@
 
 *26 septembre 2017*
 
-![Logo de WordPress à gauche, une flèche, puis le logo de Medium à droite.](../images/posts/657b1-1tasnb14oyovxpbfjr6mg6w.png)
+![Logo de WordPress à gauche, une flèche, puis le logo de Medium à droite.](./images/posts/657b1-1tasnb14oyovxpbfjr6mg6w.png)
 
 *Wordpress, Medium ou Jekyll : quel outil de blogging choisir ? Comparatif des avantages, limites et cas d'usage de chaque plateforme pour créer et gérer ton blog.*
 

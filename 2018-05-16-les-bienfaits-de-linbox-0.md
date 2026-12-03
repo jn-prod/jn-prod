@@ -2,7 +2,7 @@
 
 *16 mai 2018*
 
-![Piles de dossiers papier entassées sur un bureau ; derrière, une personne se tient la tête.](../images/posts/e0a38-10yto40xd793dweahzoxsta.jpeg)
+![Piles de dossiers papier entassées sur un bureau ; derrière, une personne se tient la tête.](./images/posts/e0a38-10yto40xd793dweahzoxsta.jpeg)
 
 *L’inbox 0 transforme ton rapport aux emails : découvre comment cette méthode de productivité simple permet de commencer chaque journée l’esprit libre.*
 
@@ -25,7 +25,7 @@ Il en était de même pour les emails qu’ils soient de clients ou de tierces, 
 
 C’est donc pour me débarrasser de ce vieux démons, qu’avant d’entamer une nouvelle expérience professionnelle, j’ai adopté radicalement du jour au lendemain l’inbox 0. C’est avec simplicité que j’ai archivé sans tri ni relecture tous les emails de plus d’un mois. Pour les emails de moins d’un mois, le tri était simple, un passage direct à la poubelle pour toutes les newsletters. Une relecture de tous les emails restant un à un que ce concluait soit par un archivage soit par une réponse.
 
-![inbox zero](../images/posts/0c183-1_g8fkft15lcn-3j_75pfaq.jpeg)
+![inbox zero](./images/posts/0c183-1_g8fkft15lcn-3j_75pfaq.jpeg)
 
 Cela fait donc deux ans que j’applique quotidiennement l’inbox 0 (j’ai de façon certaine beaucoup moins de mail que Jean). Ma journée de travail commence sans comparaison plus positivement après avoir traité tous les emails et me procure un sentiment d’apaisement et de clairvoyance pour le reste de la journée.
 

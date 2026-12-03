@@ -2,7 +2,7 @@
 
 *19 janvier 2015*
 
-![Entraînement VTT sur home-trainer](../images/posts/d379f-0z0tfhj6okz30ro44.jpg)
+![Entraînement VTT sur home-trainer](./images/posts/d379f-0z0tfhj6okz30ro44.jpg)
 
 *Quatre séances de home-trainer (pédalage, force, foncier, PMA, sprint) pour progresser en VTT, même quand la météo te garde à la maison.*
 
@@ -69,6 +69,6 @@ Les séances de type « sprint » développent ta **puissance explosive** : des 
 
 ## Choisir son home-trainer
 
-![Home-trainer au chaud plutôt que le VTT dans la boue](../images/posts/e90c1-06qy1vq7xb58tr2om.jpg)
+![Home-trainer au chaud plutôt que le VTT dans la boue](./images/posts/e90c1-06qy1vq7xb58tr2om.jpg)
 
 Pour préparer ton achat, prends tous les renseignements nécessaires dans le dossier [Comment choisir son home-trainer pour l'entraînement VTT](/comment-choisir-son-hometrainer-entrainement-vtt.html).

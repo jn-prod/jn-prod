@@ -2,7 +2,7 @@
 
 *19 octobre 2018*
 
-![Vélo accroché au mur d'une entrée, à côté d'un portemanteau](../images/posts/habitude-intersaison.jpg)
+![Vélo accroché au mur d'une entrée, à côté d'un portemanteau](./images/posts/habitude-intersaison.jpg)
 
 <em>Si je suis aujourd'hui un "touche à tout" sportif, c'est surement parce que mes entraineurs ont entretenu cette facette de ma personnalité tout le long de ma carrière. En saison, je faisais jusqu'à trente heures de vélo par semaine, avec 2-3 coupures allant de trois jours à une semaine. Alors, quand venais la fin de la saison, généralement, c'était le ras le bol, j'avais vraiment hâte de profiter de cette coupure. Mon seul tracas, combien de temps ? Couper trop longtemps était synonyme de perdre mes acquis, pas assez et je ne récupérerais pas assez physiquement et psychologiquement.</em>
 

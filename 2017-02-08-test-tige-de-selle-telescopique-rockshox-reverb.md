@@ -2,7 +2,7 @@
 
 *8 février 2017*
 
-![Tige de selle télescopique RockShox Reverb montée sur un VTT, vue de dessus avec sa selle, sur fond de gravier.](../images/posts/Rockshox-Reverb_dropper-seatpost_updates_5_detail.jpg)
+![Tige de selle télescopique RockShox Reverb montée sur un VTT, vue de dessus avec sa selle, sur fond de gravier.](./images/posts/Rockshox-Reverb_dropper-seatpost_updates_5_detail.jpg)
 
 *Quels sont les avantages d'une tige de selle télescopique ? Pourquoi avoir choisi le Rockshox Reverb ? Voici, le test.*
 
@@ -118,6 +118,6 @@ Un prix public TTC annoncé à 350€ le rockshox Reverb ne sera pas offerte à 
 
 Découvre par toi-même le plaisir de rouler sur une tige de selle télescopique ROCKSHOX REVERB et profite des bonnes adresses suivantes et de leurs prix attractifs:
 
-![Tige de Selle Télescopique ROCKSHOX REVERB](../images/posts/2154b-0on0ct9jh4z8cleqj.jpg)
+![Tige de Selle Télescopique ROCKSHOX REVERB](./images/posts/2154b-0on0ct9jh4z8cleqj.jpg)
 
 *Tige de Selle Télescopique ROCKSHOX REVERB*

@@ -2,7 +2,7 @@
 
 *22 mars 2019*
 
-![Cycliste casqué, lunettes de soleil, devant la tour Eiffel](../images/posts/steven-le-hyaric.jpg)
+![Cycliste casqué, lunettes de soleil, devant la tour Eiffel](./images/posts/steven-le-hyaric.jpg)
 
 *Aujourd'hui, découvrez le défi fou de Steven Le Hyaric, une traversée des montagnes sans moteur pour Jochen Mesle et Max Kroneck, le rapport à la compétition d'Anton Krupicka...*
 

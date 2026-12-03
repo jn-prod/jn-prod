@@ -2,7 +2,7 @@
 
 *13 février 2017*
 
-![Home trainer au chaud vs VTT dans la boue?](../images/posts/dec76-0cscharjawldysi56.jpg)
+![Home trainer au chaud vs VTT dans la boue?](./images/posts/dec76-0cscharjawldysi56.jpg)
 
 *Avant de pouvoir s'entrainement en VTT sur un home-trainer, faut-il encore choisir le modèle le plus adapté.*
 
@@ -88,7 +88,7 @@ L’ergotrainer peut celon le modèle évoluer vers un Home Trainer Virtuel grâ
 
 ### Virtual Trainer
 
-![Home Trainer ELITE REALPOWER WIRELESS](../images/posts/bb212-0bx2pkg9g-z2gzrlm.jpg)
+![Home Trainer ELITE REALPOWER WIRELESS](./images/posts/bb212-0bx2pkg9g-z2gzrlm.jpg)
 
 *Home Trainer ELITE REALPOWER WIRELESS*
 
@@ -126,7 +126,7 @@ Choisir un modèle d’home-trainer qui se nettoie facilement est un plus.
 
 ## 5/ Quelques conseils d’utilisation de ton home-trainer {#conseils}
 
-![Home Trainer ELITE REALPOWER WIRELESS](../images/posts/91fb5-0fgh8hb1_kl1ubyul.jpg)
+![Home Trainer ELITE REALPOWER WIRELESS](./images/posts/91fb5-0fgh8hb1_kl1ubyul.jpg)
 
 Home Trainer ELITE REALPOWER WIRELESS
 
@@ -154,7 +154,7 @@ l’home-trainer par son frottement brûle la gomme de ton pneu arrière plus ra
 
 ### Home Trainer TACX BLUE MATIC T2650 (Cyclo-trainer)
 
-![Home Trainer TACX BLUE MATIC T2650](../images/posts/28b49-0-7a5ib4fvmj9s-fa.jpg)
+![Home Trainer TACX BLUE MATIC T2650](./images/posts/28b49-0-7a5ib4fvmj9s-fa.jpg)
 
 *Home Trainer TACX BLUE MATIC T2650*
 
@@ -170,7 +170,7 @@ l’home-trainer par son frottement brûle la gomme de ton pneu arrière plus ra
 
 ### Home Trainer TACX I-FLOW T2270 (Ergo-trainer)
 
-![Home Trainer TACX I-FLOW T2270](../images/posts/eec12-0xbhdkpvkwiznfftv.jpg)
+![Home Trainer TACX I-FLOW T2270](./images/posts/eec12-0xbhdkpvkwiznfftv.jpg)
 
 *Home Trainer TACX I-FLOW T2270*
 
@@ -187,7 +187,7 @@ l’home-trainer par son frottement brûle la gomme de ton pneu arrière plus ra
 
 ### Home Trainer TACX BUSHIDO Smart T2780 (Virtual trainer)
 
-![Home Trainer TACX BUSHIDO Smart T2780](../images/posts/d9123-0_f4jzckdyphq0ioy.jpg)
+![Home Trainer TACX BUSHIDO Smart T2780](./images/posts/d9123-0_f4jzckdyphq0ioy.jpg)
 
 *Home Trainer TACX BUSHIDO Smart T2780*
 
@@ -207,7 +207,7 @@ Cette application permet notamment de prendre part à des courses cyclistes clas
 
 ### Home Trainer TACX I-GENIUS Multiplayer Smart T2010 (Virtual trainer)
 
-![Home Trainer TACX I-GENIUS Multiplayer Smart T2010](../images/posts/042f2-0naxiwzfmybfepba7.jpg)
+![Home Trainer TACX I-GENIUS Multiplayer Smart T2010](./images/posts/042f2-0naxiwzfmybfepba7.jpg)
 
 *Home Trainer TACX I-GENIUS Multiplayer Smart T2010*
 

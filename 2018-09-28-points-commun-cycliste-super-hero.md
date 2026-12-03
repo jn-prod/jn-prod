@@ -2,7 +2,7 @@
 
 *30 septembre 2018*
 
-![Illustration de Batman et Robin sur un tandem](../images/posts/batmanbike-820-810x506.jpg)
+![Illustration de Batman et Robin sur un tandem](./images/posts/batmanbike-820-810x506.jpg)
 
 <em>Il en faut du courage pour faire du vélo. Pourtant vous êtes des milliers à en faire tous les jours. A qui ressemble le plus le cycliste en 2018?
 </em>

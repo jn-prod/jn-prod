@@ -2,7 +2,7 @@
 
 *17 février 2014*
 
-![Un cardiofréquencemètre avec cadence](../images/posts/d8edb-0mw_03xhl0mtujzgh.jpg)
+![Un cardiofréquencemètre avec cadence](./images/posts/d8edb-0mw_03xhl0mtujzgh.jpg)
 
 *Un plan d'entraînement VTT sur la semaine pour gagner en endurance et en force explosive, et boucler ta rando de 40 km en 2 h.*
 
@@ -17,7 +17,7 @@
 
 - Un **home-trainer**.
 
-![Un home-trainer](../images/posts/0da70-0_-v_xbssthnulu4r.jpg)
+![Un home-trainer](./images/posts/0da70-0_-v_xbssthnulu4r.jpg)
 
 ## Correspondance cardiaque
 

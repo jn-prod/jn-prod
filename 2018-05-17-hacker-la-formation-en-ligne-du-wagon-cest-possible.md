@@ -2,7 +2,7 @@
 
 *17 mai 2018*
 
-![Capture d'écran de la page d'accueil d'une formation en ligne, bandeau bleu](../images/posts/c5003-1kssthhideej19hixqnerug.png)
+![Capture d'écran de la page d'accueil d'une formation en ligne, bandeau bleu](./images/posts/c5003-1kssthhideej19hixqnerug.png)
 
 <em>Voulant toujours aller plus loin dans mes growth-hack la programmation devenait incontournable. Attiré par la track en ligne growth-hack de Le Wagon, je n’ai jamais terminé l’achat de ma formation, pourtant c’est comme si je l’avais suivi.</em>
 

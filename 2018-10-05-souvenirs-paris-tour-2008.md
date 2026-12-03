@@ -2,7 +2,7 @@
 
 *5 octobre 2018*
 
-![Peloton de coureurs sur une route de campagne plate](../images/posts/17100507121120413515302883.jpg)
+![Peloton de coureurs sur une route de campagne plate](./images/posts/17100507121120413515302883.jpg)
 
 <em>aujourd'hui, je vais vous parler de quelques souvenirs que m'évoquent le mois d'octobre. Plus que de belles couleurs , des coucher de soleil et des châtaignes qui ornent les routes, voici quelques souvenirs au coeur du peloton.
 </em>

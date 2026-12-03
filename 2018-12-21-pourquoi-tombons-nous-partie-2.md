@@ -2,7 +2,7 @@
 
 *21 décembre 2018*
 
-![Deux hommes dans le salon d'un manoir, l'un en robe de chambre, l'autre en costume](../images/posts/batman-blesse.jpg)
+![Deux hommes dans le salon d'un manoir, l'un en robe de chambre, l'autre en costume](./images/posts/batman-blesse.jpg)
 
 <em>Si tu fais partie de ceux qui sont restés sur leur fin à la lecture de la <a href="/pourquoi-tombons-nous.html">première partie de cette story</a> bonne lecture. bonne lecture. Sinon bon rattrapage et bonne lecture !</em>
 

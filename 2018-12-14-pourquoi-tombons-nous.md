@@ -2,7 +2,7 @@
 
 *14 décembre 2018*
 
-![Route de montagne longeant des falaises de roche rouge au soleil](../images/posts/route-de-montagne.jpg)
+![Route de montagne longeant des falaises de roche rouge au soleil](./images/posts/route-de-montagne.jpg)
 
 *Cyclo-cross à 15 ans, cyclisme professionnel, chutes et reconversions : un récit en quatre chapitres sur les épreuves qui forgent un sportif.*
 

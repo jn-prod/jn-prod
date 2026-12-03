@@ -2,7 +2,7 @@
 
 *14 février 2017*
 
-![Pompe haute pression pour suspension RockShox](../images/posts/a3d50-0omp6q8ru_v_v0drm.jpg)
+![Pompe haute pression pour suspension RockShox](./images/posts/a3d50-0omp6q8ru_v_v0drm.jpg)
 
 *SAG, compression, blocage, détente : l’ordre et la méthode pour régler la fourche et l’amortisseur de son VTT, et que faire si le blocage ne marche plus.*
 
@@ -56,7 +56,7 @@ Le SAG, c’est l’enfoncement de la suspension à l’arrêt, sous ton seul po
 - **Un ressort trop mou** abîme le matériel : la suspension talonne souvent sur les gros chocs, même en XC.
 - **La température change la pression.** L’air ne réagit pas de la même façon à 0 °C et à 30 °C : vérifie la pression chaque mois. L’hiver, l’air se comprime, ajoute environ 5 % de pression ; l’été, il se dilate, retires-en environ 5 %. C’est le conseil que m’a donné un mécanicien de chez Fox.
 
-![Jared Graves au championnat du monde de DH 2013](../images/posts/89754-0y1psiewctqe8xr-m.jpg)
+![Jared Graves au championnat du monde de DH 2013](./images/posts/89754-0y1psiewctqe8xr-m.jpg)
 
 *Jared Graves au championnat du monde de DH 2013. Photo yeticycles.com*
 

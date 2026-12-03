@@ -2,7 +2,7 @@
 
 *30 novembre 2018*
 
-![Homme debout contre un mur gris, un vélo de ville à la main, vêtu d'un t-shirt imprimé « Vélo boulot dodo ».](../images/posts/tshirt_velo-boulot-dodo.png)
+![Homme debout contre un mur gris, un vélo de ville à la main, vêtu d'un t-shirt imprimé « Vélo boulot dodo ».](./images/posts/tshirt_velo-boulot-dodo.png)
 
 *Aller travailler à vélo chaque matin : les bienfaits du vélo-taf sur le moral et la santé, à travers deux ans de pratique quotidienne sur le canal de Pontivy.*
 

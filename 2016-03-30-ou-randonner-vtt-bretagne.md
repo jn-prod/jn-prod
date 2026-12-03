@@ -2,7 +2,7 @@
 
 *30 mars 2016*
 
-![Trois vététistes, de dos, montent un sentier à travers une lande d'herbes sèches et de bruyère, vers une butte rocheuse.](../images/posts/bf91f-04tn2madty8ffu2ug.jpg)
+![Trois vététistes, de dos, montent un sentier à travers une lande d'herbes sèches et de bruyère, vers une butte rocheuse.](./images/posts/bf91f-04tn2madty8ffu2ug.jpg)
 
 *Circuits VTT en Bretagne par région : Finistère, Morbihan, Côtes-d'Armor, Ille-et-Vilaine. 9 espaces VTT FFC labellisés et calendrier des randonnées organisées.*
 
@@ -19,7 +19,7 @@
 
 ## 1/ Chaque week-end des milliers de VTTistes sillonnent les sentiers de Bretagne en VTT {#preambule}
 
-![Carte des voies vertes accessibles au VTT en Bretagne](../images/posts/a1019-0eb-pflbqbfbuhb14.jpg)
+![Carte des voies vertes accessibles au VTT en Bretagne](./images/posts/a1019-0eb-pflbqbfbuhb14.jpg)
 
 Carte des voies vertes accessibles en randonnée VTT en Bretagne
 
@@ -35,7 +35,7 @@ Toutes les randonnées VTT organisées valent le détour, ne serais-ce que pour 
 
 ## 2/ Les randos de la côte Nord de Bretagne à VTT de Brest au Mont-Saint-Michel (Finistère, Côtes d’Armor, Ille et Vilaine) {#cote-nord}
 
-![Randonnée VTT au mont st michel](../images/posts/04f42-0nrby8alnuktzebeg.jpg)
+![Randonnée VTT au mont st michel](./images/posts/04f42-0nrby8alnuktzebeg.jpg)
 
 Randonnée VTT au mont st michel ©safrantours.com
 
@@ -49,7 +49,7 @@ On arrêtera de longer la face de la Bretagne au Mont Saint Michel. On découvri
 
 ## 3/ Les randos de l’intérieur des Terres à VTT (Finistère, Côtes d’Armor, Ille et Vilaine, Morbihan et Loire Atlantique) {#interieur-bretagne}
 
-![Randonnée VTT parc Naturel Régional d'Armorique](../images/posts/105eb-0-dfntbdaminuvgyn.jpg)
+![Randonnée VTT parc Naturel Régional d'Armorique](./images/posts/105eb-0-dfntbdaminuvgyn.jpg)
 
 Randonnée VTT parc Naturel Régional d’Armorique ©<a  href="http://www.tourismebretagne.com/decouvrir-les-destinations/coeur-de-bretagne-kalon-breizh/les-incontournables/les-monts-d-arree" target="_blank">tourismebretagne.com</a>
 
@@ -67,7 +67,7 @@ On finira un peu plus à l’est de la Bretagne, sur l’espace VTT du Pays de l
 
 ## 4/ Les randos de la côte Sud à VTT de Brest à Nantes (Finistère, Morbihan, Loire Atlantique) {#sud-bretagne}
 
-![Randonnée VTT en Cornouaille ©ouest-cornouaille.com](../images/posts/f2277-0jmbuxkcfyonj3pxw.jpg)
+![Randonnée VTT en Cornouaille ©ouest-cornouaille.com](./images/posts/f2277-0jmbuxkcfyonj3pxw.jpg)
 
 Randonnée VTT en Cornouaille ©<a  href="http://www.ouest-cornouaille.com/randonnees-accompagnees-et-circuits_secteur-ouest-cornouaille/randonnees-vtt-dans-ouest-cornouaille/1111" target="_blank">ouest-cornouaille.com</a>
 
@@ -81,7 +81,7 @@ On finira notre tour de Bretagne VTT par Nantes, bien qu’en région du Pays de
 
 ## 5/ Récapitulatif des 9 sites labellisés VTT FFC {#site-ffc}
 
-![balise site VTT FFC](../images/posts/6512f-00uqqunzuq26gp-p3.jpg)
+![balise site VTT FFC](./images/posts/6512f-00uqqunzuq26gp-p3.jpg)
 
 balise site VTT FFC
 

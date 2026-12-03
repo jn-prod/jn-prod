@@ -2,7 +2,7 @@
 
 *12 mars 2013*
 
-![La charte de la Mountain Bikers Foundation](../images/posts/b2ad1-0jz8kn8h4cwgy7ytz.jpg)
+![La charte de la Mountain Bikers Foundation](./images/posts/b2ad1-0jz8kn8h4cwgy7ytz.jpg)
 
 *Accès aux sentiers, courtoisie, respect de la nature : pourquoi adhérer à la MBF, l'association nationale qui défend la pratique du VTT.*
 
@@ -44,7 +44,7 @@ Sois le premier ambassadeur de ta discipline : reste courtois et respectueux des
 
 Participe à l'équilibre entre la nature et ta passion pour ce sport en osmose avec elle.
 
-![Fabien Barel, parrain de la MBF](../images/posts/667f1-0wh5gwbe6bg6-_nog.jpg)
+![Fabien Barel, parrain de la MBF](./images/posts/667f1-0wh5gwbe6bg6-_nog.jpg)
 
 ## Envie de devenir acteur de cette charte ?
 

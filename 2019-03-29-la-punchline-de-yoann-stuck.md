@@ -2,7 +2,7 @@
 
 *29 mars 2019*
 
-![Coureur à l'arrivée d'une course, fumigènes rouges en main, dans une rue pavée](../images/posts/yoann-stuck.jpeg)
+![Coureur à l'arrivée d'une course, fumigènes rouges en main, dans une rue pavée](./images/posts/yoann-stuck.jpeg)
 
 *Aujourd'hui, découvrez la punchline de Yoann Stuck, une semaine d'avant course avec Ryan Sandes, les 25 meilleures destinations pour randonner, s'entrainer sans courir, la vélobox.*
 

@@ -2,7 +2,7 @@
 
 *28 mai 2013*
 
-![Test du Camelbak Lobo](../images/posts/1ec09-0r4e75xjf9inhwb23.png)
+![Test du Camelbak Lobo](./images/posts/1ec09-0r4e75xjf9inhwb23.png)
 
 *Test du sac d'hydratation Camelbak Lobo en VTT : caractéristiques, confort, poche à eau, ce qu'on a aimé et moins aimé.*
 

@@ -2,7 +2,7 @@
 
 *19 mars 2013*
 
-![je porte un casque](../images/posts/8a8fb-0hctopcasbp8taxou.jpg)
+![je porte un casque](./images/posts/8a8fb-0hctopcasbp8taxou.jpg)
 
 *Pourquoi porter un casque à vélo et en VTT, et comment bien le régler. Les chiffres qui font réfléchir et les bons réflexes.*
 

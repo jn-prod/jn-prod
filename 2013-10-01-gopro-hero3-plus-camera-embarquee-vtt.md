@@ -2,7 +2,7 @@
 
 *1 octobre 2013*
 
-![GoPro HERO3+, plus petite et plus légère](../images/posts/a074c-0l8pyjzfrgkyirwve.jpg)
+![GoPro HERO3+, plus petite et plus légère](./images/posts/a074c-0l8pyjzfrgkyirwve.jpg)
 
 *Avant-première de la GoPro HERO3+ Black Edition : plus compacte, plus légère, mode SuperView, Auto Low Light et meilleure autonomie. Le détail des nouveautés.*
 
@@ -34,7 +34,7 @@ Haute résolution et fréquences d'images élevées (1440p48, 1080p60, 960p100, 
 
 La HERO3+ Black Edition prend des photos en 12 Mpx jusqu'à 30 images/seconde, idéales pour l'action rapide. Le mode Time Lapse capture automatiquement à 0,5 / 1 / 2 / 5 / 10 / 30 ou 60 s d'intervalle ; la rafale pleine résolution tient 3, 5 ou 10 images/seconde.
 
-![GoPro HERO3+ SuperView](../images/posts/71d80-06-df5cdpzuwfjerp.jpg)
+![GoPro HERO3+ SuperView](./images/posts/71d80-06-df5cdpzuwfjerp.jpg)
 
 ### SuperView
 
@@ -56,4 +56,4 @@ La qualité du son compte autant que celle de l'image. La HERO3+ capte les sons 
 
 Autonomie de batterie 30 % plus longue, et connectivité 4× plus rapide avec la GoPro App : prévisualisation quasi temps réel, partage facilité, et télécommande Wi-Fi permettant de contrôler jusqu'à 50 caméras à 180 m.
 
-![GoPro HERO3+ Black Edition](../images/posts/6d3e4-019scxydxs9yuiv-k.jpg)
+![GoPro HERO3+ Black Edition](./images/posts/6d3e4-019scxydxs9yuiv-k.jpg)

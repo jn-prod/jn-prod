@@ -2,7 +2,7 @@
 
 *30 septembre 2026*
 
-![Vue depuis une dalle rocheuse sur une vallée couverte de forêt, sous un ciel bleu sans nuage.](../images/posts/broceliande-siege-de-merlin.jpg)
+![Vue depuis une dalle rocheuse sur une vallée couverte de forêt, sous un ciel bleu sans nuage.](./images/posts/broceliande-siege-de-merlin.jpg)
 
 [Paimpont](https://maps.app.goo.gl/zQG3AtCYShfiXrZr5?g_st=ic), le 5 juillet 2026. Une journée à marcher dans la forêt de Brocéliande, sur les traces du siège de Merlin. Fujifilm X70 © Nicolas Jouanno.
 

@@ -2,7 +2,7 @@
 
 *22 novembre 2013*
 
-![La caméra embarquée Drift Ghost-S](../images/posts/47161-0rip67q2-z6z_m5fn.jpg)
+![La caméra embarquée Drift Ghost-S](./images/posts/47161-0rip67q2-z6z_m5fn.jpg)
 
 *Drift Innovation dévoile la Ghost-S : capteur Sony 12 Mpx, 1080p60, écran intégré, mode boîte noire et 3h30 d'autonomie. Présentation de la caméra d'action.*
 

@@ -2,7 +2,7 @@
 
 *23 juillet 2019*
 
-![Formulaire de recherche du site VTT.bzh devant un paysage de chemin avec des vététistes](../images/posts/vttbzh.png)
+![Formulaire de recherche du site VTT.bzh devant un paysage de chemin avec des vététistes](./images/posts/vttbzh.png)
 
 Aujourd’hui, ceux qui ne me suivent pas sur facebook vont redécouvrir un projet né en 2013: vtt.bzh, que je mettais hors-ligne il y a un an.
 

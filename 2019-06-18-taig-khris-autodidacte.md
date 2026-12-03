@@ -2,7 +2,7 @@
 
 *18 juin 2019*
 
-![Homme souriant tenant deux smartphones qui affichent une application](../images/posts/taig-khris.jpg)
+![Homme souriant tenant deux smartphones qui affichent une application](./images/posts/taig-khris.jpg)
 
 Cette semaine dédiée aux bacheliers me rappelle la seule phrase apprise à la lettre de mes années lycée, je la dois à un super prof de philo : "N'ayez pas peur d'apprendre, de vous informer et de découvrir de nouvelles choses tout au long de votre vie." Avec le recul, je me dis que s'était sa façon de nous dire que ce qui compte c'est le voyage.
 

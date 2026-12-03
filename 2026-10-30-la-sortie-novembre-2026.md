@@ -2,7 +2,7 @@
 
 *30 octobre 2026*
 
-![Pente d’herbe et de mousse parsemée de pierres plates grises, entre deux rideaux de feuillus, qui monte vers une trouée de ciel. Une branche morte traverse le premier plan.](../images/posts/la-rioja-pente-moussue.jpg)
+![Pente d’herbe et de mousse parsemée de pierres plates grises, entre deux rideaux de feuillus, qui monte vers une trouée de ciel. Une branche morte traverse le premier plan.](./images/posts/la-rioja-pente-moussue.jpg)
 
 La Rioja (Espagne), le 13 août 2026. Une randonnée dans les massifs, au lendemain de l’éclipse solaire. Fujifilm X70 © Nicolas Jouanno.
 

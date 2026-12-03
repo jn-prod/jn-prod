@@ -2,7 +2,7 @@
 
 *23 novembre 2018*
 
-![Mer sous un ciel nuageux, reflets de lumière à l'horizon](../images/posts/1029035155.jpg)
+![Mer sous un ciel nuageux, reflets de lumière à l'horizon](./images/posts/1029035155.jpg)
 
 *Comment rester motivé et progresser sans compétition ? Sources de motivation, gestion des saisons et entraînement intelligent pour les sportifs autodidactes.*
 

@@ -2,7 +2,7 @@
 
 *5 septembre 2017*
 
-![Développeur au clavier devant un écran affichant du code, sur un bureau en bois](../images/posts/ee0f0-1runhnmhrsyxmx90d-rppoa.jpeg)
+![Développeur au clavier devant un écran affichant du code, sur un bureau en bois](./images/posts/ee0f0-1runhnmhrsyxmx90d-rppoa.jpeg)
 
 ##
 
@@ -13,7 +13,7 @@ En 2016, je fermais ma première entreprise. Un commerce local de sport. Pendant
 Avec le recul, je dirais que je venais donc de donner vie à un projet pour lequel j’étais conditionné, mais pas passionné. On me promettait de grands exploits comme ceux réalisés quelques années plus tôt sur ma bicyclette. Pourtant, en 2016, je fermais la boutique, prenant un nouveau départ, apprenant de mes erreurs et me fixant de nouveaux objectifs.
 
 Au 1er janvier 2017, vient l’heure des résolutions avec des changements à prendre en compte. Le premier, je vais être papa pour la première fois (la plus belle chose de ma vie). Le deuxième, je vais avoir trente ans (et je sais enfin dire non!)? Le troisième, avec ma femme nous construisons notre futur chez NOUS (YES!).
-<figure class="wp-caption"><img src="../images/posts/2877c-1eithqetbmyn8u933ipzsmg.jpeg" alt="©Thinkstock" />
+<figure class="wp-caption"><img src="./images/posts/2877c-1eithqetbmyn8u933ipzsmg.jpeg" alt="©Thinkstock" />
 <figcaption class="wp-caption-text">©Thinkstock</figcaption>
 </figure>
 <blockquote>
@@ -22,7 +22,7 @@ Au 1er janvier 2017, vient l’heure des résolutions avec des changements à pr
 Pendant 10 ans, je me suis dit qu’avec des études de marketing, un passif dans le sport et un CV de “M. Tout Le Monde” dans le retail de sport, il me serait impossible de sortir des railles. C’est-à-dire, à longueur de journée, dressez des Excel, réaliser des allés-retour de maquette des prochaines promotions et rédiger nombre de comptes rendus. Mais je suis un battant.
 
 A côté de mon activité professionnelle, ça fait aussi 10 ans que je m’amuse à lancer, «bootstrap», des projets personnels sur fond de site internet sans apprendre à coder, limité par les outils disponibles et le plus souvent par leur coût.
-<figure class="wp-caption"><img src="../images/posts/77a9b-1fhdbbyabl24dcabgexhpow.png" alt="Chaine youtube the family" />
+<figure class="wp-caption"><img src="./images/posts/77a9b-1fhdbbyabl24dcabgexhpow.png" alt="Chaine youtube the family" />
 <figcaption class="wp-caption-text"><a href="https://www.youtube.com/user/Startupfood" target="_blank" rel="nofollow">Chaine youtube the family</a></figcaption>
 </figure>
 <blockquote>
@@ -31,7 +31,7 @@ A côté de mon activité professionnelle, ça fait aussi 10 ans que je m’amus
 Debut 2017, je découvrais “THE FAMILY” et leur <a href="https://medium.com/lion-by-thefamily/comment-devenir-growth-hacker-8b5387c4c767" target="_blank" rel="nofollow">mindest growth</a>, en même temps, je me prenais de passion pour les startups et leurs histoires. En m’imprégnant de ressources sur le growth hacking, je me rendais rapidement compte que cette discipline est le croisement entre les mondes de la tech et du marketing. Ce que je trouvais parfait, venant du marketing, je me disais que je pouvais ce croisement. Je dévorais donc nombre de ressources sur la discipline, me demandant quels skills pouvaient me manquer pour briller dans ce métier. Lisant et entendant à plusieurs reprises qu’il est mieux de savoir coder je me demandais lors : Apprendre à coder, pour quoi faire?
 
 A ce moment-là, ce que je savais plus que tout, était que mon idéal professionnel se trouvait sur internet. Je ne veux plus retourner en magasin, je veux découvrir d’autres façons de travailler, trouver de nouveau challenge, découvrir l’instantanéité du web. Je n’aurais jamais été aussi sûr de ce chois que le jour où j’ai refusé 2000€/mois pour une nouvelle aventure professionnelle dans le commerce.
-<figure class="wp-caption"><img src="../images/posts/8f833-1glqrdjmo0myyuik5d1idxg.png" alt="site web du wagon" />
+<figure class="wp-caption"><img src="./images/posts/8f833-1glqrdjmo0myyuik5d1idxg.png" alt="site web du wagon" />
 <figcaption class="wp-caption-text"><a href="https://www.lewagon.com/fr" target="_blank" rel="nofollow">site web du wagon</a></figcaption>
 </figure>
 <blockquote>
@@ -40,7 +40,7 @@ A ce moment-là, ce que je savais plus que tout, était que mon idéal professio
 Maintenant, que je commence à savoir ce que je veux, il est donc temps de construire un plan d’action. La première étape de celui-ci est bien évidemment d’apprendre à coder. Openclassrooms, le Wagon, Youtube et Medium deviennent donc mes nouvelles bibles en 2017. HTML, CSS &amp; JAVASCRIPT, j’apprends les bases et plus. Je refont mes side-projects grâce à mes nouvelles compétences. Je publie mon code sur <a href="http://github.com/jn-prod" target="_blank" rel="nofollow">GitHub</a>. Je crée mes APIs en scrappant en NODEjs des données sur le web. Bref, je m’éclate !
 
 Bien sûr, je n’ai pas la prétention d’être ou de devenir un ingénieur. Je sais que dans ce domaine, j’ai encore beaucoup d’autres choses à apprendre. Mais, je sais aussi ce que je suis maintenant capable de faire : un MVP (Minimum Valuable Prodcut), une API, … mais surtout passer de l’idée à la réalisation.
-<figure class="wp-caption"><img src="../images/posts/21d8e-1qcj1veggw6yciebqwl3q7w.png" alt="welcometothejungle" />
+<figure class="wp-caption"><img src="./images/posts/21d8e-1qcj1veggw6yciebqwl3q7w.png" alt="welcometothejungle" />
 <figcaption class="wp-caption-text"><a href="https://www.welcometothejungle.co/professions/product-manager" target="_blank" rel="nofollow">fiche metier de product manager sur welcometothejungle</a></figcaption>
 </figure>
 <blockquote>
@@ -49,7 +49,7 @@ Bien sûr, je n’ai pas la prétention d’être ou de devenir un ingénieur. J
 En 2017, je prends conscience que plus que le marketing, le growth hacking et le développement de site (ou application web), ce qui me passionne par-dessus tout est de gérer un projet web. En faisant un tour sur <a href="https://www.welcometothejungle.co/professions/product-manager" target="_blank" rel="nofollow">cette page métier de <strong>welcometothejungle</strong></a>, je comprends que mon job idéal est : <strong>Product Manager</strong>.
 
 Alors, en 2018, il me reste encore des choses à apprendre professionnellement sur l’UX/UI, la méthode Agile et le développement web et personnellement d’accroître ma stack technique: redis, Ruby on Rails, ReactJS. Avec un passif de marketing, d’entrepreneur et la motivation d’un métier qui me passionne, je sais que je vais encore passer de longues heures à apprendre et à exécuter ces nouvelles méthodes, techniques, bref utiliser ces nouveaux Savoirs au profit de mes side-projects et de l’entreprise dans laquelle j’évolue en tant que <strong>Product Manager</strong>.
-<figure class="wp-caption"><img src="../images/posts/271c7-1ifym3opmtqfg1epk-fzeyg.jpeg" alt="Bradley Wiggins" />
+<figure class="wp-caption"><img src="./images/posts/271c7-1ifym3opmtqfg1epk-fzeyg.jpeg" alt="Bradley Wiggins" />
 <figcaption class="wp-caption-text">Bradley Wiggins est le cycliste éclectique et anti-conformiste qui me passione le plus … <a href="https://fr.wikipedia.org/wiki/Bradley_Wiggins" target="_blank" rel="nofollow">lien wikipedia</a></figcaption>
 </figure>
 <blockquote>
@@ -105,7 +105,7 @@ Vous avez dit un site web ? Oui mais je ne sais pas coder, je ne suis pas déve
 Un CMS opensource type Wordpress, Joomla, Prestashop, Magento … que l’on héberge soit même chez OVH ou autre, coût de l’opération 5€/mois une flexibilité à 50% quand on ne sait pas coder avec un kit de module long comme mon bras. Vous aurez d’avantage de temps pour réfléchir à votre projet, comptez minimum 1 jour à 1 semaine et peu être quelques cheveux perdus en route !
 
 Lacé de passer des heures à configurer l’hébergement, la base de données, le CMS, le thème … payer un an d’hébergement pour un projet qui meurt quelques mois plus tard quand il n’atteint pas le marché. Les mois passent, les factures s’accumulent, le business modèle ne se valide pas, et “flop”, un autre projet qui n’a pas atteint son équilibre financier au cimetière.
-<figure class="wp-caption"><img src="../images/posts/189a1-1eanj7r6w5dwjh7wivduuda.jpeg" alt="HTML 5" />
+<figure class="wp-caption"><img src="./images/posts/189a1-1eanj7r6w5dwjh7wivduuda.jpeg" alt="HTML 5" />
 <figcaption class="wp-caption-text">HTML 5</figcaption>
 </figure>
 
@@ -120,7 +120,7 @@ Et là, c’est l’évidence, c’est la JUNGLE!! Des langages, toujours plus d
 Je commence par le HTML5 “finger in the nose”. Il faut dire que les années à retoucher les thèmes Wordpress m’ont bien aidées. Ensuite, j’enchaîne direct sur le CSS3 découvre “flex” et la création d’un vrai thème responsive. Et pour gagner en rapidité je m’initie à Twitter Bootstrap et Fontawesome.
 
 Géniale maintenant, s’en est fini de la recherche DU thème responsive qui me convient, de la vectorisation d’image sur Skecth pour faire des icones qui ressemblent finalement aux standards actuels. Ça devient aussi simple que de se lancer sur squarespace. En plus, comme je comprends mon code, il m’est super simple de le faire évoluer et de l’optimiser pour le SEO.
-<figure class="wp-caption"><img src="../images/posts/fa4c1-1dhztb_t6gjm6j8ouhwcqxa.png" alt="GITHUB"/>
+<figure class="wp-caption"><img src="./images/posts/fa4c1-1dhztb_t6gjm6j8ouhwcqxa.png" alt="GITHUB"/>
 <figcaption class="wp-caption-text">GITHUB</figcaption>
 </figure>
 
@@ -131,7 +131,7 @@ C’est cool, j’ai appris à coder une page web statique en même pas un mois.
 L’économie de temps: “check” ! Bon, maintenant, il faut aller au bout de l’idée en économisant encore plus de $$$. Je paye un nom de domaine 1€, oui encore, mais c’est inévitable ! Je ne cède pas sur l’hébergement et ne l’ajoute pas à mon panier! Je me dis qu’il doit bien y avoir un moyen de ne pas payer d’hébergement trop cher quand on sait coder.
 
 Je découvre Github et son service Github pages et là c’est la révélation! Je dois rajouter une ligne à mon fil rouge: le versioning ! Car, oui, si l’on peut héberger une page statique avec ce service, ce n’est pas le but premier de celui-ci ! Quelques heures plus tard, les bases de Git et GitHub en poche, le site est en ligne et une nouvelle aventure commence.
-<figure class="wp-caption"><img src="../images/posts/e8b22-11czy1ngfc50mjx7vxlphqa.png" alt="NODE JS" />
+<figure class="wp-caption"><img src="./images/posts/e8b22-11czy1ngfc50mjx7vxlphqa.png" alt="NODE JS" />
 <figcaption class="wp-caption-text">NODE JS</figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ J’ai fait le choix de rester sur un langage que je connaissais : le JavaScrip
 <hr />
 
 ### NodeJS: npm install
-<figure class="wp-caption"><img src="../images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg" alt="Node JS" />
+<figure class="wp-caption"><img src="./images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg" alt="Node JS" />
 <figcaption class="wp-caption-text">Node JS</figcaption>
 </figure>
 
@@ -216,7 +216,7 @@ Les packages disponibles sous NodeJS ont été d’une grande utilité et leur d
 <hr />
 
 ### MongoDB la base de donnée NoSQL
-<figure class="wp-caption"><img src="../images/posts/16e54-1ta4qkthto-rmupnr08mbg.jpeg" alt="MongoDB" />
+<figure class="wp-caption"><img src="./images/posts/16e54-1ta4qkthto-rmupnr08mbg.jpeg" alt="MongoDB" />
 <figcaption class="wp-caption-text">MongoDB</figcaption>
 </figure>
 

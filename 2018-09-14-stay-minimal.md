@@ -2,7 +2,7 @@
 
 *14 septembre 2018*
 
-![Logo « #STAYMINIMAL » en lettres blanches dans un disque noir.](../images/posts/maxresdefault.jpg)
+![Logo « #STAYMINIMAL » en lettres blanches dans un disque noir.](./images/posts/maxresdefault.jpg)
 
 *Comment coder son premier MVP : retour d'expérience entre growth hacking et product management, avec les leçons tirées d'un parcours autodidacte.*
 
@@ -12,7 +12,7 @@ _Revenons un peu en arrière. Nous sommes en 2018, je quitte l'école avec un di
 
 En 2016, je baissais une dernière fois le rideau de ma première entreprise: un commerce local de sport outdoor. Une expérience enrichissantes m'a prouvée que rien n'était acquis. Ce n'est pas parce que tu es reconnus sur ton marché, que tu le connais ainsi que ses leviers que l'entreprise sera florissante. Avec toute mon arrogances, je me suis heurté à la réalité du commerce physique, ses coûts élevés, ses marges faibles. Le choc a été violant.
 
-![Chaine youtube the family](../images/posts/77a9b-1fhdbbyabl24dcabgexhpow.png)
+![Chaine youtube the family](./images/posts/77a9b-1fhdbbyabl24dcabgexhpow.png)
 
 *<a href="https://www.youtube.com/user/Startupfood" target="_blank" rel="nofollow">Chaine youtube the family</a>*
 
@@ -24,7 +24,7 @@ Depuis mon adolescence, je fais de sites internet pour m'amuser, avec le goût d
 
 D'ailleurs, en 2013, je crée mon premier side project: [vtt.bzh](https://github.com/jn-prod/www-vtt-bzh). Un site qui me permet d'expérimenter ce que j'apprends du digital au détour de la magie du web 2.0. Un moment d'évasion dans ce flow quotidien de retailer. Ce site internet réaliser avec Wordpress enregistre vite ses premiers succès, pour atteindre 10 000 visiteurs mensuel. Il ne scale pas, car je fais ma curation à la main. Il est lent car, ne sachant pas coder, je lui ai ajouter 70+ plugins pour lui ajouter des features. Il se perd dans un quantités de features cumulées mais jamais abandonnées.
 
-![site web du wagon](../images/posts/8f833-1glqrdjmo0myyuik5d1idxg.png)
+![site web du wagon](./images/posts/8f833-1glqrdjmo0myyuik5d1idxg.png)
 
 *<a href="https://www.lewagon.com/fr" target="_blank" rel="nofollow">site web du wagon</a>*
 
@@ -40,7 +40,7 @@ Lors de mes recherches, c'est au détour d'un article sur welcometothejungle, qu
 
 Voilà, comment j'arrive à la conclusion que pour m'épanouir professionnelement dans le domaine de la gestion de projet web et avoir une casquette d'avantage "product" que "projet", il me faut avoir des connaissances solides en développement.
 
-![welcometothejungle](../images/posts/21d8e-1qcj1veggw6yciebqwl3q7w.png)
+![welcometothejungle](./images/posts/21d8e-1qcj1veggw6yciebqwl3q7w.png)
 
 *<a href="https://www.welcometothejungle.co/professions/product-manager" target="_blank" rel="nofollow">fiche metier de product manager sur welcometothejungle</a>*
 
@@ -66,7 +66,7 @@ Ce que j’ai appris avant tout, c'est à apprendre. Le développement ne se lim
 
 Mais n'oublions pas pourquoi je me suis lancé ce challenge: développer un produit digital qui à de la valeur pour ses utilisateurs.
 
-![NODE JS](../images/posts/e8b22-11czy1ngfc50mjx7vxlphqa.png)
+![NODE JS](./images/posts/e8b22-11czy1ngfc50mjx7vxlphqa.png)
 
 *NODE JS*
 
@@ -93,7 +93,7 @@ Comme moi, commence à parler de ton MVP sur une landing page, en écrivant un p
 
 Bref, établis ton camp de base pour mobiliser tes futurs users. Crée un niveau d'engagement tel qu'ils viendraient eux-mêmes défendre ton idée à l'assemblée nationale.
 
-![Node JS](../images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg)
+![Node JS](./images/posts/74ddb-1utch2gz4b5xfvt2dxhgnvq2x.jpeg)
 
 *Node JS*
 

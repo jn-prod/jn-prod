@@ -2,7 +2,7 @@
 
 *12 octobre 2018*
 
-![Silhouette d'un homme poussant son vélo dans une rue la nuit, en noir et blanc](../images/posts/living-alone.jpg)
+![Silhouette d'un homme poussant son vélo dans une rue la nuit, en noir et blanc](./images/posts/living-alone.jpg)
 
 *Le sport comme rendez-vous avec soi-même : réflexion sur la solitude en cyclisme, surf et running, entre liberté apprivoisée et dépassement de soi.*
 

@@ -2,7 +2,7 @@
 
 *12 février 2017*
 
-![Smartphone qui affiche une application de suivi d'activité : histogramme des pas par mois et compteur à 55 000 pas.](../images/posts/e0b76bf4d60afc3bf83e25f6bf3cefb4.png)
+![Smartphone qui affiche une application de suivi d'activité : histogramme des pas par mois et compteur à 55 000 pas.](./images/posts/e0b76bf4d60afc3bf83e25f6bf3cefb4.png)
 
 *Pour progresser en VTT, il faut un juste équilibre entre l'entrainement technique et le physique. Voici comment améliorer ces capacités.*
 

@@ -18,11 +18,11 @@ Un repo par domaine, chacun avec son historique.
 
 ### Entraînement (expérimental)
 
-[jn-prod/training](https://github.com/jn-prod/training) — compétence de lecture d'entraînement : croiser la charge objective avec la disponibilité subjective du journal, et lire le jour. Compétence seule, distribution en skill : le LLM hôte connecte les sources déclarées par l'utilisateur et présente une entrée JSON normalisée ; le domaine ne fait que la compétence, sans état personnel. Lecture éducative, jamais prescription.
+[jn-prod/training](https://github.com/jn-prod/training) — compétence de lecture d'entraînement : croiser la charge objective avec la disponibilité subjective du journal, et lire le jour. Compétence seule, distribution en skill : le LLM hôte connecte les sources déclarées par l'utilisateur et présente une entrée JSON normalisée ; le domaine ne fait que la compétence, sans état personnel. Lecture éducative, jamais prescription. Point d'entrée : [llms.txt](https://raw.githubusercontent.com/jn-prod/training/master/docs/llms.txt), base canonique training.nicolasjouanno.com en cours de publication.
 
 ### Événements outdoor (expérimental)
 
-[jn-prod/outdoor](https://github.com/jn-prod/outdoor) — fiabilisation générique de la recherche d'événements outdoor (VTT, trail, gravel, randonnée pédestre), France au minimum, sur sources publiques distribuées. Résultats normalisés et sourcés (schéma d'événement v0.2.0), inconnues explicites, aucune exhaustivité promise.
+[jn-prod/outdoor](https://github.com/jn-prod/outdoor) — fiabilisation générique de la recherche d'événements outdoor (VTT, trail, gravel, randonnée pédestre), France au minimum, sur sources publiques distribuées. Résultats normalisés et sourcés (schéma d'événement v0.2.0), inconnues explicites, aucune exhaustivité promise. Point d'entrée : [llms.txt](https://raw.githubusercontent.com/jn-prod/outdoor/main/llms.txt), skill [discovery](https://raw.githubusercontent.com/jn-prod/outdoor/main/skills/discovery/SKILL.md), base canonique outdoor.nicolasjouanno.com en cours de publication.
 
 ## Compositions
 

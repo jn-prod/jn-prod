@@ -22,7 +22,7 @@ Un repo par domaine, chacun avec son historique.
 
 ### Événements outdoor (expérimental)
 
-[jn-prod/outdoor](https://github.com/jn-prod/outdoor) — fiabilisation générique de la recherche d'événements outdoor (VTT, trail, gravel, randonnée pédestre), France au minimum, sur sources publiques distribuées. Résultats normalisés et sourcés (schéma d'événement v0.2.0), inconnues explicites, aucune exhaustivité promise. Point d'entrée : [llms.txt](https://raw.githubusercontent.com/jn-prod/outdoor/main/llms.txt), skill [discovery](https://raw.githubusercontent.com/jn-prod/outdoor/main/skills/discovery/SKILL.md), base canonique outdoor.nicolasjouanno.com en cours de publication.
+[jn-prod/outdoor](https://github.com/jn-prod/outdoor) — fiabilisation générique de la recherche d'événements outdoor (VTT, trail, gravel, randonnée pédestre), France au minimum, sur sources publiques distribuées. Résultats normalisés et sourcés (schéma d'événement v0.2.0), inconnues explicites, aucune exhaustivité promise. Canonique sur [outdoor.nicolasjouanno.com](https://outdoor.nicolasjouanno.com/llms.txt), skill [discovery](https://outdoor.nicolasjouanno.com/skills/discovery/SKILL.md).
 
 ## Compositions
 

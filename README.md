@@ -18,7 +18,7 @@ Un repo par domaine, chacun avec son historique.
 
 ### Entraînement (expérimental)
 
-[jn-prod/training](https://github.com/jn-prod/training) — compétence de lecture d'entraînement : croiser la charge objective avec la disponibilité subjective du journal, et lire le jour. Compétence seule, distribution en skill : le LLM hôte connecte les sources déclarées par l'utilisateur et présente une entrée JSON normalisée ; le domaine ne fait que la compétence, sans état personnel. Lecture éducative, jamais prescription. Point d'entrée : [llms.txt](https://raw.githubusercontent.com/jn-prod/training/master/docs/llms.txt), skill [daily-read](https://raw.githubusercontent.com/jn-prod/training/master/skills/daily-read/SKILL.md), base canonique training.nicolasjouanno.com en cours de publication.
+[jn-prod/training](https://github.com/jn-prod/training) — compétence de lecture d'entraînement : croiser la charge objective avec la disponibilité subjective du journal, et lire le jour. Compétence seule, distribution en skill : le LLM hôte connecte les sources déclarées par l'utilisateur et présente une entrée JSON normalisée ; le domaine ne fait que la compétence, sans état personnel. Lecture éducative, jamais prescription. Point d'entrée : [llms.txt](https://raw.githubusercontent.com/jn-prod/training/master/llms.txt), skill [daily-read](https://raw.githubusercontent.com/jn-prod/training/master/skills/daily-read/SKILL.md), base canonique training.nicolasjouanno.com en cours de publication.
 
 ### Événements outdoor (expérimental)
 
